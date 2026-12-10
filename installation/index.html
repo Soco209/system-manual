@@ -6,10 +6,10 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="System User Manual for FSL Learn — Filipino Sign Language Vocabulary Learning Platform">
+        <meta name="description" content="Official System User Manual for FSLearn — Filipino Sign Language Vocabulary & Assessment Platform (Version 2.0.0)">
       
       
-        <meta name="author" content="FSL Learn Development Team">
+        <meta name="author" content="Marian G. Marchan, Raymart T. Upao, Anjo A. Fernandez">
       
       
       
@@ -22,12 +22,12 @@
         
       
       
-      <link rel="icon" href="../assets/images/favicon.png">
+      <link rel="icon" href="../assets/logo.svg">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
-        <title>Installation - FSL Learn User Manual</title>
+        <title>Installation & Setup - FSLearn User Manual</title>
       
     
     
@@ -48,14 +48,18 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
       
     
     
       <link rel="stylesheet" href="../css/print-site.css">
     
       <link rel="stylesheet" href="../css/print-site-material.css">
+    
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
     
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -73,7 +77,7 @@
     
     
     
-    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="light-blue">
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -82,7 +86,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#system-installation-and-setup-guide" class="md-skip">
+        <a href="#installation-and-configuration-guide" class="md-skip">
           Skip to content
         </a>
       
@@ -98,10 +102,9 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href=".." title="FSL Learn User Manual" class="md-header__button md-logo" aria-label="FSL Learn User Manual" data-md-component="logo">
+    <a href=".." title="FSLearn User Manual" class="md-header__button md-logo" aria-label="FSLearn User Manual" data-md-component="logo">
       
-  
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <img src="../assets/logo.svg" alt="logo">
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
@@ -112,13 +115,13 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            FSL Learn User Manual
+            FSLearn User Manual
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Installation
+              Installation & Setup
             
           </span>
         </div>
@@ -131,7 +134,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="light-blue"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
     
       <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -141,7 +144,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="light-blue"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
     
       <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -224,13 +227,12 @@
 
 <nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href=".." title="FSL Learn User Manual" class="md-nav__button md-logo" aria-label="FSL Learn User Manual" data-md-component="logo">
+    <a href=".." title="FSLearn User Manual" class="md-nav__button md-logo" aria-label="FSLearn User Manual" data-md-component="logo">
       
-  
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <img src="../assets/logo.svg" alt="logo">
 
     </a>
-    FSL Learn User Manual
+    FSLearn User Manual
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -249,7 +251,7 @@
   <span class="md-ellipsis">
     
   
-    Home
+    Home & Overview
   
 
     
@@ -285,7 +287,7 @@
   <span class="md-ellipsis">
     
   
-    Installation
+    Installation & Setup
   
 
     
@@ -303,7 +305,7 @@
   <span class="md-ellipsis">
     
   
-    Installation
+    Installation & Setup
   
 
     
@@ -329,10 +331,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#system-requirements" class="md-nav__link">
+  <a href="#pre-installation-checklist" class="md-nav__link">
     <span class="md-ellipsis">
       
-        System Requirements
+        Pre-Installation Checklist
       
     </span>
   </a>
@@ -340,93 +342,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#step-by-step-installation-instructions" class="md-nav__link">
+  <a href="#step-by-step-deployment-instructions-windows-laragon" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Step-by-Step Installation Instructions
+        Step-by-Step Deployment Instructions (Windows Laragon)
       
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="Step-by-Step Installation Instructions">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#retrieve-the-application-codebase" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Retrieve the Application Codebase
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#configure-the-web-server-laragon-on-windows" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Configure the Web Server (Laragon on Windows)
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#set-up-and-initialize-the-mysql-database" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Set Up and Initialize the MySQL Database
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#configure-database-and-environment-settings" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Configure Database and Environment Settings
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#set-up-the-python-machine-learning-service" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Set Up the Python Machine Learning Service
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#start-the-services" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Start the Services
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#verify-the-installation" class="md-nav__link">
+  <a href="#post-installation-verification" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Verify the Installation
+        Post-Installation Verification
       
     </span>
   </a>
@@ -455,7 +385,34 @@
   <span class="md-ellipsis">
     
   
-    Usage
+    User Operations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../administration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Administration
   
 
     
@@ -495,6 +452,33 @@
   
 
     
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Support & Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
   </ul>
 </nav>
                   </div>
@@ -522,10 +506,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#system-requirements" class="md-nav__link">
+  <a href="#pre-installation-checklist" class="md-nav__link">
     <span class="md-ellipsis">
       
-        System Requirements
+        Pre-Installation Checklist
       
     </span>
   </a>
@@ -533,93 +517,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#step-by-step-installation-instructions" class="md-nav__link">
+  <a href="#step-by-step-deployment-instructions-windows-laragon" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Step-by-Step Installation Instructions
+        Step-by-Step Deployment Instructions (Windows Laragon)
       
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="Step-by-Step Installation Instructions">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#retrieve-the-application-codebase" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Retrieve the Application Codebase
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#configure-the-web-server-laragon-on-windows" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Configure the Web Server (Laragon on Windows)
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#set-up-and-initialize-the-mysql-database" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Set Up and Initialize the MySQL Database
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#configure-database-and-environment-settings" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Configure Database and Environment Settings
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#set-up-the-python-machine-learning-service" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Set Up the Python Machine Learning Service
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#start-the-services" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Start the Services
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#verify-the-installation" class="md-nav__link">
+  <a href="#post-installation-verification" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Verify the Installation
+        Post-Installation Verification
       
     </span>
   </a>
@@ -643,188 +555,82 @@
 
 
 
-<h1 id="system-installation-and-setup-guide">System Installation and Setup Guide<a class="headerlink" href="#system-installation-and-setup-guide" title="Permanent link">&para;</a></h1>
-<p>This guide provides technical instructions for configuring, deploying, and verifying the <strong>FSL Learn</strong> application on a local server or development workstation.</p>
-<p>The platform employs a hybrid architecture:</p>
+<h1 id="installation-and-configuration-guide">Installation and Configuration Guide<a class="headerlink" href="#installation-and-configuration-guide" title="Permanent link">&para;</a></h1>
+<p>This guide provides step-by-step instructions for preparing, configuring, deploying, and verifying <strong>FSLearn (Version 2.0.0)</strong> on a local workstation or school server using Windows Laragon (or XAMPP on macOS).</p>
+<h2 id="pre-installation-checklist">Pre-Installation Checklist<a class="headerlink" href="#pre-installation-checklist" title="Permanent link">&para;</a></h2>
+<p>Before launching FSLearn on a local workstation or school server, verify that the following prerequisites are satisfied:</p>
 <ul>
-<li><strong>PHP Web Backend &amp; Assets</strong>: Served via Apache (recommended: Laragon on Windows or XAMPP on macOS) using PDO MySQL.</li>
-<li><strong>Python Machine Learning Service</strong>: A FastAPI microservice running on Uvicorn that evaluates MediaPipe hand landmark vectors for real-time sign classification.</li>
+<li><strong>Laragon (Windows)</strong> or <strong>XAMPP (macOS)</strong> is installed with <strong>Apache</strong> (<code>mod_rewrite</code> enabled), <strong>PHP 8.3</strong> (with <strong>Zend OPcache</strong> enabled in <code>php.ini</code> for optimal performance), and <strong>MySQL 8.4</strong> running on port <code>3306</code> (<code>127.0.0.1</code>).</li>
+<li><strong>Python 3.11+</strong> is installed and accessible from the command line.</li>
+<li><strong>Port <code>80</code></strong> (HTTP Apache) and <strong>Port <code>8000</code></strong> (FastAPI ML &amp; Asset Service) are free and not blocked by another application.</li>
+<li>Valid <strong>Hugging Face Read tokens</strong> (<code>HF_TOKEN</code> for <code>model.pkl</code> and <code>HF_ASSET_TOKEN</code> for gesture GIFs/images) have been obtained from the project repository administrator.</li>
 </ul>
-<h2 id="system-requirements">System Requirements<a class="headerlink" href="#system-requirements" title="Permanent link">&para;</a></h2>
-<p>Before beginning the installation, verify that the host machine satisfies the following hardware and software requirements:</p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Component</th>
-<th style="text-align: left;">Minimum Specification</th>
-<th style="text-align: left;">Recommended Specification</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;"><strong>Operating System</strong></td>
-<td style="text-align: left;">Windows 10 (64-bit) or macOS 12+</td>
-<td style="text-align: left;">Windows 11 (64-bit) or macOS Sonoma</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Web Server</strong></td>
-<td style="text-align: left;">Apache 2.4.x (via Laragon 6.x or XAMPP 8.2+)</td>
-<td style="text-align: left;">Laragon 6.0 Full (Windows)</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>PHP Runtime</strong></td>
-<td style="text-align: left;">PHP 8.1.x or 8.2.x (with PDO MySQL, JSON, cURL, OpenSSL)</td>
-<td style="text-align: left;">PHP 8.2+ 64-bit</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Python Runtime</strong></td>
-<td style="text-align: left;">Python 3.10.x to 3.12.x (64-bit)</td>
-<td style="text-align: left;">Python 3.11.9 (64-bit)</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Database Server</strong></td>
-<td style="text-align: left;">MySQL 8.0+ or MariaDB 10.4+ (Default port: 3306)</td>
-<td style="text-align: left;">MySQL 8.0.35+ (<code>utf8mb4</code> encoding)</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Client Browser</strong></td>
-<td style="text-align: left;">Google Chrome 110+, Microsoft Edge 110+, or Firefox 115+</td>
-<td style="text-align: left;">Google Chrome (optimal WebRTC and MediaPipe support)</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Camera Hardware</strong></td>
-<td style="text-align: left;">Integrated 720p webcam or USB web camera</td>
-<td style="text-align: left;">1080p 30fps webcam for live sign recognition</td>
-</tr>
-</tbody>
-</table>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
-<p>Always ensure database credentials, secret keys, and passwords remain private. Never commit plain-text credentials to public repositories. Back up your <code>fsl_learn</code> database regularly before applying migrations or upgrading software packages.</p>
+<p>Keep <code>backend/.env</code> private and never commit Hugging Face tokens (<code>HF_TOKEN</code>, <code>HF_ASSET_TOKEN</code>) or database credentials to public repositories. Back up your <code>fsl_learn</code> database regularly before applying schema migrations or upgrading runtimes.</p>
 </div>
-<h2 id="step-by-step-installation-instructions">Step-by-Step Installation Instructions<a class="headerlink" href="#step-by-step-installation-instructions" title="Permanent link">&para;</a></h2>
-<p>Follow these numbered steps to configure the web server, database, and Python services.</p>
-<h3 id="retrieve-the-application-codebase">Retrieve the Application Codebase<a class="headerlink" href="#retrieve-the-application-codebase" title="Permanent link">&para;</a></h3>
-<p>Clone the project repository to your local workspace using Git (https://github.com/your-username/FINAL-FSL.git), or extract the provided capstone release archive:</p>
+<h2 id="step-by-step-deployment-instructions-windows-laragon">Step-by-Step Deployment Instructions (Windows Laragon)<a class="headerlink" href="#step-by-step-deployment-instructions-windows-laragon" title="Permanent link">&para;</a></h2>
+<ol>
+<li>
+<p><strong>Obtain the Project Files</strong>: Clone or extract the <code>FINAL-FSL</code> project folder to your workspace (e.g., <code>C:\path\to\FINAL-FSL</code>):</p>
 <div class="language-powershell highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">git</span> <span class="n">clone</span> <span class="n">https</span><span class="p">://</span><span class="n">github</span><span class="p">.</span><span class="n">com</span><span class="p">/</span><span class="n">your-username</span><span class="p">/</span><span class="n">FINAL-FSL</span><span class="p">.</span><span class="n">git</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="nb">cd </span><span class="n">FINAL-FSL</span>
 </span></code></pre></div>
-<h3 id="configure-the-web-server-laragon-on-windows">Configure the Web Server (Laragon on Windows)<a class="headerlink" href="#configure-the-web-server-laragon-on-windows" title="Permanent link">&para;</a></h3>
-<p>The easiest deployment environment on Windows is <strong>Laragon</strong>:</p>
-<ol>
-<li>
-<p>Install and launch <strong>Laragon</strong>.</p>
 </li>
 <li>
-<p>Click <strong>Start All</strong> to activate both <strong>Apache</strong> and <strong>MySQL</strong>.</p>
-</li>
-<li>
-<p>Confirm that Apache is listening on port <code>80</code> (or <code>8080</code>) and MySQL is listening on port <code>3306</code>.</p>
-</li>
-<li>
-<p>Deploy the application files into Laragon's document root directory (<code>C:\laragon\www\fsl_learn</code>):</p>
-<ul>
-<li>Create the directory <code>C:\laragon\www\fsl_learn</code> if it does not exist.</li>
-<li>Copy all files from <code>backend/php/</code> directly into <code>C:\laragon\www\fsl_learn\</code>.</li>
-<li>Ensure <code>.htaccess</code> is copied to <code>C:\laragon\www\fsl_learn\.htaccess</code> to enable API URL rewrites.</li>
-<li>Copy the <code>frontend/</code> directory into <code>C:\laragon\www\fsl_learn\frontend\</code>.</li>
-</ul>
-</li>
-</ol>
-<p>Alternatively, if running the Windows deployment helper script, execute <code>start.bat</code> in the project root:</p>
-<div class="language-bat highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="k">start</span>.bat
+<p><strong>Configure Environment Secrets</strong>: Copy <code>backend/.env.example</code> to <code>backend/.env</code> and populate <code>HF_TOKEN</code> and <code>HF_ASSET_TOKEN</code>. Never commit <code>backend/.env</code> to version control:</p>
+<div class="language-ini highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="na">HF_TOKEN</span><span class="o">=</span><span class="s">hf_your_model_read_token_here</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="na">HF_ASSET_TOKEN</span><span class="o">=</span><span class="s">hf_your_asset_read_token_here</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="na">HF_REPO_ID</span><span class="o">=</span><span class="s">anjofernandez/fslearn-gesture-assets</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="na">HF_MODEL_FILENAME</span><span class="o">=</span><span class="s">models/model.pkl</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="na">HF_ASSET_REPO_ID</span><span class="o">=</span><span class="s">anjofernandez/fslearn-gesture-assets</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="na">HF_ASSET_REPO_TYPE</span><span class="o">=</span><span class="s">dataset</span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="na">HF_ASSET_REVISION</span><span class="o">=</span><span class="s">main</span>
 </span></code></pre></div>
-<p>This automated batch script synchronizes the web assets, verifies the directory structures, opens the default browser, and launches the Python service.</p>
-<h3 id="set-up-and-initialize-the-mysql-database">Set Up and Initialize the MySQL Database<a class="headerlink" href="#set-up-and-initialize-the-mysql-database" title="Permanent link">&para;</a></h3>
-<p>The application connects to a MySQL database named <code>fsl_learn</code>.</p>
-<p>You can import the schema manually via the MySQL CLI or HeidiSQL (included with Laragon):</p>
+</li>
+<li>
+<p><strong>Initialize the MySQL Database</strong>: Start <strong>Apache</strong> and <strong>MySQL</strong> in Laragon, create the database <code>fsl_learn</code> (<code>utf8mb4_unicode_ci</code>), import <code>database/fslearn_database.sql</code> (12 tables + 289 lessons), and apply <code>database/migrations/20261209_add_principal_report_indexes.sql</code> (6 composite indexes):</p>
 <div class="language-sql highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="k">CREATE</span><span class="w"> </span><span class="k">DATABASE</span><span class="w"> </span><span class="k">IF</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">EXISTS</span><span class="w"> </span><span class="o">`</span><span class="n">fsl_learn</span><span class="o">`</span><span class="w"> </span><span class="nb">CHARACTER</span><span class="w"> </span><span class="k">SET</span><span class="w"> </span><span class="n">utf8mb4</span><span class="w"> </span><span class="k">COLLATE</span><span class="w"> </span><span class="n">utf8mb4_unicode_ci</span><span class="p">;</span>
 </span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="n">USE</span><span class="w"> </span><span class="o">`</span><span class="n">fsl_learn</span><span class="o">`</span><span class="p">;</span>
 </span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="k">SOURCE</span><span class="w"> </span><span class="k">C</span><span class="p">:</span><span class="o">/</span><span class="n">path</span><span class="o">/</span><span class="k">to</span><span class="o">/</span><span class="k">FINAL</span><span class="o">-</span><span class="n">FSL</span><span class="o">/</span><span class="k">database</span><span class="o">/</span><span class="n">fslearn_database</span><span class="p">.</span><span class="k">sql</span><span class="p">;</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="k">SOURCE</span><span class="w"> </span><span class="k">C</span><span class="p">:</span><span class="o">/</span><span class="n">path</span><span class="o">/</span><span class="k">to</span><span class="o">/</span><span class="k">FINAL</span><span class="o">-</span><span class="n">FSL</span><span class="o">/</span><span class="k">database</span><span class="o">/</span><span class="n">migrations</span><span class="o">/</span><span class="mi">20261209</span><span class="n">_add_principal_report_indexes</span><span class="p">.</span><span class="k">sql</span><span class="p">;</span>
 </span></code></pre></div>
-<p>Alternatively, the PHP backend contains an automatic bootstrap engine in <code>backend/php/config.php</code>. Upon the first API request, the system calls <code>ensure_database()</code> to automatically create missing tables, indexes, constraints, seed the 263 lessons, and restore the protected Principal account (<code>username: principal</code>).</p>
-<h3 id="configure-database-and-environment-settings">Configure Database and Environment Settings<a class="headerlink" href="#configure-database-and-environment-settings" title="Permanent link">&para;</a></h3>
-<p>Database credentials and service URLs are defined in <code>backend/php/config.php</code>. By default, the system uses standard Laragon local credentials. You can override these using system environment variables or by editing your local configuration:</p>
-<div class="language-ini highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="c1"># Database Connection Settings</span>
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="na">DB_HOST</span><span class="o">=</span><span class="s">127.0.0.1</span>
-</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="na">DB_PORT</span><span class="o">=</span><span class="s">3306</span>
-</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="na">DB_USER</span><span class="o">=</span><span class="s">your_db_username</span>
-</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="na">DB_PASS</span><span class="o">=</span><span class="s">your_db_password_here</span>
-</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="na">DB_NAME</span><span class="o">=</span><span class="s">fsl_learn</span>
-</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>
-</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="c1"># Python ML Microservice URL</span>
-</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="na">ML_SERVICE_URL</span><span class="o">=</span><span class="s">http://127.0.0.1:8000</span>
-</span></code></pre></div>
-<p>Sample PHP configuration excerpt from <code>backend/php/config.php</code>:</p>
-<div class="language-php highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="x">define('DB_HOST', getenv('DB_HOST') ?: '127.0.0.1');</span>
-</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="x">define('DB_PORT', getenv('DB_PORT') ?: '3306');</span>
-</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="x">define('DB_USER', getenv('DB_USER') ?: 'root');</span>
-</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="x">define('DB_PASS', getenv('DB_PASS') ?: '');</span>
-</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="x">define('DB_NAME', getenv('DB_NAME') ?: 'fsl_learn');</span>
-</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="x">define('ML_SERVICE_URL', getenv('ML_SERVICE_URL') ?: 'http://127.0.0.1:8000');</span>
-</span></code></pre></div>
-<h3 id="set-up-the-python-machine-learning-service">Set Up the Python Machine Learning Service<a class="headerlink" href="#set-up-the-python-machine-learning-service" title="Permanent link">&para;</a></h3>
-<p>The ML service processes hand landmark coordinates sent from the browser client during live sign recognition.</p>
-<p>Open a terminal or command prompt, navigate to the <code>backend/</code> directory, create a Python virtual environment, and install all required packages:</p>
-<div class="language-powershell highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="nb">cd </span><span class="n">backend</span>
-</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="n">python</span> <span class="n">-m</span> <span class="n">venv</span> <span class="n">venv</span>
-</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>
-</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="c"># On Windows (PowerShell or Command Prompt):</span>
-</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="p">.\</span><span class="n">venv</span><span class="p">\</span><span class="n">Scripts</span><span class="p">\</span><span class="n">activate</span>
-</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a>
-</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="c"># On macOS or Linux:</span>
-</span><span id="__span-5-8"><a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="c"># source venv/bin/activate</span>
-</span><span id="__span-5-9"><a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a>
-</span><span id="__span-5-10"><a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a><span class="n">python</span> <span class="n">-m</span> <span class="n">pip</span> <span class="n">install</span> <span class="p">-</span><span class="n">-upgrade</span> <span class="n">pip</span>
-</span><span id="__span-5-11"><a id="__codelineno-5-11" name="__codelineno-5-11" href="#__codelineno-5-11"></a><span class="n">pip</span> <span class="n">install</span> <span class="n">-r</span> <span class="n">requirements</span><span class="p">.</span><span class="n">txt</span>
-</span></code></pre></div>
-<p>The <code>requirements.txt</code> file installs the following packages:</p>
-<ul>
-<li><code>fastapi==0.115.0</code></li>
-<li><code>uvicorn[standard]==0.30.6</code></li>
-<li><code>python-multipart==0.0.9</code></li>
-<li><code>pydantic==2.9.2</code></li>
-<li><code>numpy&gt;=1.26.0,&lt;2.2.0</code></li>
-<li><code>scikit-learn&gt;=1.3.0,&lt;1.6</code></li>
-<li><code>joblib&gt;=1.3.0</code></li>
-<li><code>mediapipe&gt;=0.10.0</code></li>
-<li><code>opencv-python&gt;=4.8.0</code></li>
-</ul>
-<h3 id="start-the-services">Start the Services<a class="headerlink" href="#start-the-services" title="Permanent link">&para;</a></h3>
-<p>Start the Python FastAPI server from the active virtual environment:</p>
-<div class="language-powershell highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="n">python</span> <span class="n">run</span><span class="p">.</span><span class="n">py</span>
-</span></code></pre></div>
-<p>The terminal displays startup information confirming Uvicorn is listening:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>=======================================================
-</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a> FSL Learn — ML Recognition Service
-</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a> URL: http://0.0.0.0:8000/api/recognize
-</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a> DB API:  served by PHP on Laragon Apache
-</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a>=======================================================
-</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
-</span></code></pre></div>
-<h2 id="verify-the-installation">Verify the Installation<a class="headerlink" href="#verify-the-installation" title="Permanent link">&para;</a></h2>
-<p>To ensure every component functions correctly, perform the following verification checks:</p>
-<ol>
-<li>
-<p><strong>Verify Python ML Service Health</strong>: Open your terminal and test the health endpoint using curl:</p>
-<div class="language-powershell highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="nb">curl </span><span class="n">-i</span> <span class="n">http</span><span class="p">://</span><span class="n">127</span><span class="p">.</span><span class="n">0</span><span class="p">.</span><span class="n">0</span><span class="p">.</span><span class="n">1</span><span class="p">:</span><span class="n">8000</span><span class="p">/</span><span class="n">api</span><span class="p">/</span><span class="n">health</span>
-</span></code></pre></div>
-<p>Confirm that HTTP <code>200 OK</code> is returned with <code>{"status":"ok"}</code>.</p>
 </li>
 <li>
-<p><strong>Verify PHP Database Connection</strong>: Navigate to the PHP backend health test URL in your browser:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>http://localhost/fsl_learn/health.php
+<p><strong>Sync Files and Launch Services</strong>: Double-click or run <code>start.bat</code> from the project root:</p>
+<div class="language-bat highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="k">start</span>.bat
 </span></code></pre></div>
-<p>The response must return a valid JSON object indicating database connectivity.</p>
-</li>
-<li>
-<p><strong>Verify Web Frontend Access</strong>: Open Google Chrome and navigate to the application entrance:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>http://localhost/fsl_learn/frontend/index.html
-</span></code></pre></div>
-<p>The landing page should display the logo, navigation links, and the hero section.</p>
+<p>This script automatically copies <code>backend/php/*</code> to <code>C:\laragon\www\fsl_learn\</code> and <code>frontend/*</code> to <code>C:\laragon\www\fsl_learn\frontend\</code>, sets up the Python virtual environment in <code>backend/venv</code>, installs <code>requirements.txt</code>, and starts <code>uvicorn</code> on port <code>8000</code>.</p>
 </li>
 </ol>
-<p>Once your installation is verified, proceed to the <a href="../usage/">User Guide</a> for step-by-step role workflows, or consult the <a href="../troubleshooting/">Troubleshooting Guide</a> if you encounter any errors.</p>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>For optimal PHP API performance, verify that Zend OPcache is active in Laragon's <code>php.ini</code> with <code>opcache.enable=1</code> and <code>opcache.memory_consumption=128</code>.</p>
+</div>
+<h2 id="post-installation-verification">Post-Installation Verification<a class="headerlink" href="#post-installation-verification" title="Permanent link">&para;</a></h2>
+<p>Perform these checks immediately after launching <code>start.bat</code> to verify that both backend services and the media proxy pipeline are healthy:</p>
+<ol>
+<li>
+<p><strong>Verify FastAPI ML &amp; Asset Service Health</strong>: Open <code>http://127.0.0.1:8000/api/health</code> in a browser (or query it via terminal):</p>
+<div class="language-powershell highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nb">curl </span><span class="n">-i</span> <span class="n">http</span><span class="p">://</span><span class="n">127</span><span class="p">.</span><span class="n">0</span><span class="p">.</span><span class="n">0</span><span class="p">.</span><span class="n">1</span><span class="p">:</span><span class="n">8000</span><span class="p">/</span><span class="n">api</span><span class="p">/</span><span class="n">health</span>
+</span></code></pre></div>
+<p>Confirm that the JSON response reports:</p>
+<ul>
+<li><code>status: "ok"</code></li>
+<li><code>model_loaded: true</code></li>
+<li><code>classes_count: 26</code></li>
+<li><code>asset_token_configured: true</code></li>
+</ul>
+</li>
+<li>
+<p><strong>Verify Frontend &amp; Animated Media Pipeline</strong>: Navigate to the Landing Page and Login Portal in Google Chrome or Microsoft Edge:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>http://localhost/fsl_learn/frontend/index.html
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>http://localhost/fsl_learn/frontend/login.html
+</span></code></pre></div>
+<p>Confirm that the animated <strong>A</strong>, <strong>B</strong>, and <strong>C</strong> sign language GIF cards load cleanly (served via <code>Apache</code> &rarr; <code>assets.php</code> &rarr; FastAPI Hugging Face local disk cache).</p>
+</li>
+</ol>
+<p>Once verified, proceed to <a href="../usage/">User Operations</a> for illustrated workflows across the Principal, Teacher, and Learner portals, or <a href="../administration/">Administration</a> to configure School Years, Teachers, and Learners.</p>
 
 
 
@@ -855,6 +661,46 @@
       
         <footer class="md-footer">
   
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href=".." class="md-footer__link md-footer__link--prev" aria-label="Previous: Home &amp; Overview">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Home & Overview
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../usage/" class="md-footer__link md-footer__link--next" aria-label="Next: User Operations">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                User Operations
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
       <div class="md-copyright">
@@ -880,7 +726,7 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.sections", "navigation.top", "search.suggest", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>

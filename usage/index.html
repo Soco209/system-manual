@@ -6,28 +6,28 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="System User Manual for FSL Learn — Filipino Sign Language Vocabulary Learning Platform">
+        <meta name="description" content="Official System User Manual for FSLearn — Filipino Sign Language Vocabulary & Assessment Platform (Version 2.0.0)">
       
       
-        <meta name="author" content="FSL Learn Development Team">
+        <meta name="author" content="Marian G. Marchan, Raymart T. Upao, Anjo A. Fernandez">
       
       
       
         <link rel="prev" href="../installation/">
       
       
-        <link rel="next" href="../troubleshooting/">
+        <link rel="next" href="../administration/">
       
       
         
       
       
-      <link rel="icon" href="../assets/images/favicon.png">
+      <link rel="icon" href="../assets/logo.svg">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
-        <title>Usage - FSL Learn User Manual</title>
+        <title>User Operations - FSLearn User Manual</title>
       
     
     
@@ -48,14 +48,18 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
       
     
     
       <link rel="stylesheet" href="../css/print-site.css">
     
       <link rel="stylesheet" href="../css/print-site-material.css">
+    
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
     
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -73,7 +77,7 @@
     
     
     
-    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="light-blue">
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -82,7 +86,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#system-user-guide" class="md-skip">
+        <a href="#core-operations-and-user-instructions" class="md-skip">
           Skip to content
         </a>
       
@@ -98,10 +102,9 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href=".." title="FSL Learn User Manual" class="md-header__button md-logo" aria-label="FSL Learn User Manual" data-md-component="logo">
+    <a href=".." title="FSLearn User Manual" class="md-header__button md-logo" aria-label="FSLearn User Manual" data-md-component="logo">
       
-  
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <img src="../assets/logo.svg" alt="logo">
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
@@ -112,13 +115,13 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            FSL Learn User Manual
+            FSLearn User Manual
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Usage
+              User Operations
             
           </span>
         </div>
@@ -131,7 +134,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="light-blue"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
     
       <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -141,7 +144,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="light-blue"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
     
       <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -224,13 +227,12 @@
 
 <nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href=".." title="FSL Learn User Manual" class="md-nav__button md-logo" aria-label="FSL Learn User Manual" data-md-component="logo">
+    <a href=".." title="FSLearn User Manual" class="md-nav__button md-logo" aria-label="FSLearn User Manual" data-md-component="logo">
       
-  
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <img src="../assets/logo.svg" alt="logo">
 
     </a>
-    FSL Learn User Manual
+    FSLearn User Manual
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -249,7 +251,7 @@
   <span class="md-ellipsis">
     
   
-    Home
+    Home & Overview
   
 
     
@@ -276,7 +278,7 @@
   <span class="md-ellipsis">
     
   
-    Installation
+    Installation & Setup
   
 
     
@@ -312,7 +314,7 @@
   <span class="md-ellipsis">
     
   
-    Usage
+    User Operations
   
 
     
@@ -330,7 +332,7 @@
   <span class="md-ellipsis">
     
   
-    Usage
+    User Operations
   
 
     
@@ -356,55 +358,22 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#user-roles-and-permissions" class="md-nav__link">
+  <a href="#accessing-the-system-and-logging-in" class="md-nav__link">
     <span class="md-ellipsis">
       
-        User Roles and Permissions
+        Accessing the System and Logging In
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#accessing-the-platform-and-logging-in" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Accessing the Platform and Logging In
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#teacher-account-registration" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Teacher Account Registration
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#teacher-classroom-management" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Teacher Classroom Management
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Teacher Classroom Management">
+    <nav class="md-nav" aria-label="Accessing the System and Logging In">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#creating-a-classroom" class="md-nav__link">
+  <a href="#signing-in-to-an-existing-account" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Creating a Classroom
+        Signing In to an Existing Account
       
     </span>
   </a>
@@ -412,10 +381,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#managing-classroom-details" class="md-nav__link">
+  <a href="#new-teacher-self-registration-teacher-join" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Managing Classroom Details
+        New Teacher Self-Registration (Teacher Join)
       
     </span>
   </a>
@@ -428,22 +397,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#enrolling-and-managing-learners" class="md-nav__link">
+  <a href="#principal-portal-operations-system-administrator" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Enrolling and Managing Learners
+        Principal Portal Operations (System Administrator)
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Enrolling and Managing Learners">
+    <nav class="md-nav" aria-label="Principal Portal Operations (System Administrator)">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#adding-a-new-student-to-a-classroom" class="md-nav__link">
+  <a href="#school-years-and-academic-summary-overview" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Adding a New Student to a Classroom
+        School Years and Academic Summary Overview
       
     </span>
   </a>
@@ -451,10 +420,21 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#enrolling-an-existing-learner" class="md-nav__link">
+  <a href="#generating-and-printing-academic-reports" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Enrolling an Existing Learner
+        Generating and Printing Academic Reports
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#managing-principal-profile-and-password" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Managing Principal Profile and Password
       
     </span>
   </a>
@@ -467,77 +447,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#student-learning-experience" class="md-nav__link">
+  <a href="#teacher-portal-operations-assigned-teacher" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Student Learning Experience
+        Teacher Portal Operations (Assigned Teacher)
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#taking-module-mastery-quizzes" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Taking Module Mastery Quizzes
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#teacher-sign-spell-live-alphabet-recognition" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Teacher "Sign &amp; Spell" Live Alphabet Recognition
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#principal-code-generator" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Principal Code Generator
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#principal-reports-school-analytics" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Principal Reports &amp; School Analytics
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#profile-management-and-logging-out" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Profile Management and Logging Out
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Profile Management and Logging Out">
+    <nav class="md-nav" aria-label="Teacher Portal Operations (Assigned Teacher)">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#updating-profile-details" class="md-nav__link">
+  <a href="#presenting-fsl-curriculum-lessons-slide-view" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Updating Profile Details
+        Presenting FSL Curriculum Lessons (Slide View)
       
     </span>
   </a>
@@ -545,10 +470,82 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#logging-out" class="md-nav__link">
+  <a href="#monitoring-assigned-learners-and-student-progress-details" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Logging Out
+        Monitoring Assigned Learners and Student Progress Details
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#live-sign-spell-practice-workspace" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Live Sign &amp; Spell Practice Workspace
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#updating-teacher-profile" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Updating Teacher Profile
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#learner-portal-operations-elementary-and-high-school" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Learner Portal Operations (Elementary and High School)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Learner Portal Operations (Elementary and High School)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#fsl-learning-levels-and-progressive-category-unlocking" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FSL Learning Levels and Progressive Category Unlocking
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-step-interactive-lesson-flow-word-image-sign-language-activity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4-Step Interactive Lesson Flow (Word &rarr; Image &rarr; Sign Language &rarr; Activity)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#my-assessments-attempt-history-and-learner-profile" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        My Assessments, Attempt History, and Learner Profile
       
     </span>
   </a>
@@ -575,6 +572,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../administration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Administration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../troubleshooting/" class="md-nav__link">
         
   
@@ -583,6 +607,33 @@
     
   
     Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Support & Reference
   
 
     
@@ -622,55 +673,22 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#user-roles-and-permissions" class="md-nav__link">
+  <a href="#accessing-the-system-and-logging-in" class="md-nav__link">
     <span class="md-ellipsis">
       
-        User Roles and Permissions
+        Accessing the System and Logging In
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#accessing-the-platform-and-logging-in" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Accessing the Platform and Logging In
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#teacher-account-registration" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Teacher Account Registration
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#teacher-classroom-management" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Teacher Classroom Management
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Teacher Classroom Management">
+    <nav class="md-nav" aria-label="Accessing the System and Logging In">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#creating-a-classroom" class="md-nav__link">
+  <a href="#signing-in-to-an-existing-account" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Creating a Classroom
+        Signing In to an Existing Account
       
     </span>
   </a>
@@ -678,10 +696,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#managing-classroom-details" class="md-nav__link">
+  <a href="#new-teacher-self-registration-teacher-join" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Managing Classroom Details
+        New Teacher Self-Registration (Teacher Join)
       
     </span>
   </a>
@@ -694,22 +712,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#enrolling-and-managing-learners" class="md-nav__link">
+  <a href="#principal-portal-operations-system-administrator" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Enrolling and Managing Learners
+        Principal Portal Operations (System Administrator)
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Enrolling and Managing Learners">
+    <nav class="md-nav" aria-label="Principal Portal Operations (System Administrator)">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#adding-a-new-student-to-a-classroom" class="md-nav__link">
+  <a href="#school-years-and-academic-summary-overview" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Adding a New Student to a Classroom
+        School Years and Academic Summary Overview
       
     </span>
   </a>
@@ -717,10 +735,21 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#enrolling-an-existing-learner" class="md-nav__link">
+  <a href="#generating-and-printing-academic-reports" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Enrolling an Existing Learner
+        Generating and Printing Academic Reports
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#managing-principal-profile-and-password" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Managing Principal Profile and Password
       
     </span>
   </a>
@@ -733,77 +762,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#student-learning-experience" class="md-nav__link">
+  <a href="#teacher-portal-operations-assigned-teacher" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Student Learning Experience
+        Teacher Portal Operations (Assigned Teacher)
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#taking-module-mastery-quizzes" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Taking Module Mastery Quizzes
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#teacher-sign-spell-live-alphabet-recognition" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Teacher "Sign &amp; Spell" Live Alphabet Recognition
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#principal-code-generator" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Principal Code Generator
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#principal-reports-school-analytics" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Principal Reports &amp; School Analytics
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#profile-management-and-logging-out" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Profile Management and Logging Out
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Profile Management and Logging Out">
+    <nav class="md-nav" aria-label="Teacher Portal Operations (Assigned Teacher)">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#updating-profile-details" class="md-nav__link">
+  <a href="#presenting-fsl-curriculum-lessons-slide-view" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Updating Profile Details
+        Presenting FSL Curriculum Lessons (Slide View)
       
     </span>
   </a>
@@ -811,10 +785,82 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#logging-out" class="md-nav__link">
+  <a href="#monitoring-assigned-learners-and-student-progress-details" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Logging Out
+        Monitoring Assigned Learners and Student Progress Details
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#live-sign-spell-practice-workspace" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Live Sign &amp; Spell Practice Workspace
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#updating-teacher-profile" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Updating Teacher Profile
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#learner-portal-operations-elementary-and-high-school" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Learner Portal Operations (Elementary and High School)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Learner Portal Operations (Elementary and High School)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#fsl-learning-levels-and-progressive-category-unlocking" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FSL Learning Levels and Progressive Category Unlocking
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-step-interactive-lesson-flow-word-image-sign-language-activity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4-Step Interactive Lesson Flow (Word &rarr; Image &rarr; Sign Language &rarr; Activity)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#my-assessments-attempt-history-and-learner-profile" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        My Assessments, Attempt History, and Learner Profile
       
     </span>
   </a>
@@ -843,389 +889,211 @@
 
 
 
-<h1 id="system-user-guide">System User Guide<a class="headerlink" href="#system-user-guide" title="Permanent link">&para;</a></h1>
-<p>This guide explains how to use the <strong>FSL Learn</strong> platform according to your assigned user role: <strong>Student (Learner)</strong>, <strong>Teacher</strong>, or <strong>Principal</strong>.</p>
-<p>Every feature described below is implemented in the platform's user interface. Please follow the numbered instructions and exact button names to complete each task.</p>
-<h2 id="user-roles-and-permissions">User Roles and Permissions<a class="headerlink" href="#user-roles-and-permissions" title="Permanent link">&para;</a></h2>
-<p>The system enforces strict role-based access control. Review the permissions assigned to each account type:</p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">User Role</th>
-<th style="text-align: left;">Dashboard URL</th>
-<th style="text-align: left;">Accessible Navigation Items</th>
-<th style="text-align: left;">Primary Responsibilities</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;"><strong>Student</strong></td>
-<td style="text-align: left;"><code>student.html</code></td>
-<td style="text-align: left;"><strong>FSL Lessons</strong>, <strong>My Classroom</strong>, <strong>Profile</strong></td>
-<td style="text-align: left;">Browse lessons across Alphabet, Basic, and Intermediate levels; watch sign demonstration GIFs; mark lessons complete; take multiple-choice quizzes; track personal scores.</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Teacher</strong></td>
-<td style="text-align: left;"><code>teacher.html</code></td>
-<td style="text-align: left;"><strong>FSL Lessons</strong>, <strong>Classrooms</strong>, <strong>Sign and Spell</strong>, <strong>Profile</strong></td>
-<td style="text-align: left;">Create and manage classrooms; enroll new and existing students; track individual and class progress metrics; broadcast live sign demonstrations via camera recognition.</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Principal</strong></td>
-<td style="text-align: left;"><code>teacher.html</code></td>
-<td style="text-align: left;"><strong>Report</strong>, <strong>Code Generator</strong>, <strong>Profile</strong></td>
-<td style="text-align: left;">Generate and expire 16-character Teacher Registration Codes; review school-wide learning progress; export official Teachers, Students, and Progress reports to PDF/CSV.</td>
-</tr>
-</tbody>
-</table>
+<h1 id="core-operations-and-user-instructions">Core Operations and User Instructions<a class="headerlink" href="#core-operations-and-user-instructions" title="Permanent link">&para;</a></h1>
+<p>This chapter provides step-by-step illustrated operational workflows for accessing FSLearn and using each of its three role-based portals: <strong>Principal (System Administrator)</strong>, <strong>Assigned Teacher</strong>, and <strong>Learner (Elementary and High School)</strong>.</p>
+<h2 id="accessing-the-system-and-logging-in">Accessing the System and Logging In<a class="headerlink" href="#accessing-the-system-and-logging-in" title="Permanent link">&para;</a></h2>
+<p>FSLearn opens on a welcoming public landing page at <code>http://localhost/fsl_learn/frontend/index.html</code> featuring platform highlights and animated FSL alphabet previews, with direct <strong>START LEARNING</strong> and <strong>SIGN IN</strong> buttons leading to the unified authentication portal (<code>frontend/login.html</code>). Users are automatically routed to their role-specific workspace upon authentication.</p>
+<figure class="fsl-figure">
+<p><img alt="FSLearn Landing Page" src="../assets/images/fig02-landing-page.png" /></p>
+<figcaption>Figure 2: FSLearn Landing Page (index.html) displaying platform overview, navigation bar, and animated Alphabet GIF showcase.</figcaption>
+</figure>
+<h3 id="signing-in-to-an-existing-account">Signing In to an Existing Account<a class="headerlink" href="#signing-in-to-an-existing-account" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Open a supported browser and click <strong>SIGN IN</strong> (or navigate directly to <code>http://localhost/fsl_learn/frontend/login.html</code>).</li>
+<li>On the default <strong>Sign In</strong> tab, enter your assigned <strong>USERNAME</strong> (e.g., <code>principal</code>, <code>ana.cruz</code>, or <code>chloe.manalo</code>) and <strong>PASSWORD</strong>.</li>
+<li><em>Optional</em>: Click the eye icon inside the <strong>PASSWORD</strong> field to toggle password visibility while typing.</li>
+<li>Click <strong>Login</strong> to authenticate. Principals and Teachers are directed to <code>teacher.html</code>; Learners are directed to <code>student.html</code>.</li>
+</ol>
+<figure class="fsl-figure">
+<p><img alt="FSLearn Login Portal Sign In Tab" src="../assets/images/fig03-login-sign-in.png" /></p>
+<figcaption>Figure 3: FSLearn Login Portal (Sign In Tab) displaying role login guidance and live Alphabet GIF cards.</figcaption>
+</figure>
+<h3 id="new-teacher-self-registration-teacher-join">New Teacher Self-Registration (Teacher Join)<a class="headerlink" href="#new-teacher-self-registration-teacher-join" title="Permanent link">&para;</a></h3>
+<p>New teachers who received a single-use <strong>8-character registration code</strong> from the Principal register on the <strong>Teacher Join</strong> tab:</p>
+<ol>
+<li>Click the <strong>Teacher Join</strong> tab at the top of the login card.</li>
+<li>Enter your <strong>FIRST NAME</strong>, <strong>LAST NAME</strong>, desired <strong>USERNAME</strong>, <strong>CREATE PASSWORD</strong>, and <strong>CONFIRM PASSWORD</strong>.</li>
+<li>Enter the <strong>8-character alphanumeric TEACHER REGISTRATION CODE</strong> issued by the Principal and click <strong>Create Teacher Account</strong>.</li>
+</ol>
+<figure class="fsl-figure">
+<p><img alt="Teacher Join Self-Registration Form" src="../assets/images/fig04-teacher-join.png" /></p>
+<figcaption>Figure 4: Teacher Join self-registration form requiring the Principal-issued 8-character registration code.</figcaption>
+</figure>
+<hr />
+<h2 id="principal-portal-operations-system-administrator">Principal Portal Operations (System Administrator)<a class="headerlink" href="#principal-portal-operations-system-administrator" title="Permanent link">&para;</a></h2>
+<p>Signing in as the Principal (<code>username: principal</code>; display name: <strong>FE MASAMAYON BUTAC</strong>) opens the <strong>School Administration</strong> workspace, organized around two sidebar sections — <strong>School Administration</strong> and <strong>Reports</strong> — plus the bottom-left <strong>Profile</strong> button and <strong>Logout</strong> control.</p>
+<h3 id="school-years-and-academic-summary-overview">School Years and Academic Summary Overview<a class="headerlink" href="#school-years-and-academic-summary-overview" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Logging in as Principal lands directly on <strong>School Administration &rarr; SCHOOL YEARS</strong>, showing the <strong>ONGOING</strong> school year card (e.g., <code>SY 2026–2027</code>, Jun 1, 2026 – Mar 31, 2027) and the <strong>+ CREATE NEW SCHOOL YEAR</strong> button.</li>
+<li>Click the ongoing school year card (<strong>SY 2026–2027</strong>) to open the <strong>Academic Summary</strong> dashboard showing live KPIs (<strong>Teachers: 29</strong>, <strong>Enrolled Learners: 29</strong>, <strong>Active Classrooms: 29</strong>) and the two <strong>Academic Tools</strong> shortcuts: <strong>Teacher &amp; Class Management</strong> and <strong>Learner Management</strong>.</li>
+</ol>
+<figure class="fsl-figure">
+<p><img alt="Principal School Years View" src="../assets/images/fig05-principal-school-years.png" /></p>
+<figcaption>Figure 5: School Administration — SCHOOL YEARS view displaying ongoing SY 2026–2027 and + CREATE NEW SCHOOL YEAR button.</figcaption>
+</figure>
+<figure class="fsl-figure">
+<p><img alt="Principal SY 2026-2027 Academic Summary" src="../assets/images/fig06-principal-academic-summary.png" /></p>
+<figcaption>Figure 6: Principal SY 2026–2027 Academic Summary showing live KPIs and shortcuts to Teacher &amp; Class Management and Learner Management.</figcaption>
+</figure>
+<h3 id="generating-and-printing-academic-reports">Generating and Printing Academic Reports<a class="headerlink" href="#generating-and-printing-academic-reports" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>Click <strong>Reports</strong> in the left navigation sidebar to open <strong>Reports &amp; School Overview</strong>, displaying live <strong>SCHOOL SUMMARY</strong> KPIs (<strong>Total Learners</strong>, <strong>Average Lesson Progress</strong>, <strong>Average Assessment Score</strong>) and the two <strong>Available Reports</strong> cards.</p>
+<p><figure class="fsl-figure" markdown="1">
+<img alt="Reports and School Overview" src="../assets/images/fig07-reports-school-overview.png" />
+<figcaption>Figure 7: Reports &amp; School Overview displaying live school summary KPIs and the two available report cards.</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Click <strong>Student Assessment &amp; Progress Report</strong> to inspect <strong>All Learner Performance</strong>, <strong>Lowest Learner Progress</strong>, or <strong>Individual Learner Performance</strong> filtered by <strong>School Year</strong> and <strong>Learner Classification</strong> (<code>All</code> / <code>Elementary</code> / <code>JHS</code> / <code>Graduated</code>), complete with side-by-side progress and assessment bar charts.</p>
+<p><figure class="fsl-figure" markdown="1">
+<img alt="Student Assessment and Progress Report" src="../assets/images/fig08-student-assessment-progress-report.png" />
+<figcaption>Figure 8: Student Assessment &amp; Progress Report displaying interactive filters, summary cards, bar charts, and Generate Printable Report.</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Click <strong>Overall School Summary Report</strong> to view school-wide indicators (<strong>Total Learners</strong>, <strong>Average Lesson Progress</strong>, <strong>Average Assessment Performance</strong>, <strong>Learners With Assessment Records</strong>) and <strong>Visual Summary</strong> distribution charts.</p>
+</li>
+<li>
+<p>Click <strong>Generate Printable Report</strong> in either view to export a formatted PDF report via <strong>jsPDF</strong>.</p>
+<p><figure class="fsl-figure" markdown="1">
+<img alt="Overall School Summary Report" src="../assets/images/fig09-overall-school-summary-report.png" />
+<figcaption>Figure 9: Overall School Summary Report displaying school indicators, progress distributions, and printable PDF export.</figcaption>
+</figure></p>
+</li>
+</ol>
+<h3 id="managing-principal-profile-and-password">Managing Principal Profile and Password<a class="headerlink" href="#managing-principal-profile-and-password" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Click your profile button at the bottom-left of the sidebar (<strong>FE MASAMAYON BUTAC</strong>) to open <strong>Profile Settings</strong>.</li>
+<li>Update your profile photo or <strong>First / Middle / Last Name</strong> and click <strong>SAVE PROFILE CHANGES</strong> (<strong>Username</strong> is read-only), or click <strong>Change Password</strong> under <strong>Security &amp; Password</strong>.</li>
+</ol>
+<figure class="fsl-figure">
+<p><img alt="Principal Profile Settings" src="../assets/images/fig10-principal-profile-settings.png" /></p>
+<figcaption>Figure 10: Principal Profile Settings showing Account Information and Security &amp; Password controls.</figcaption>
+</figure>
+<hr />
+<h2 id="teacher-portal-operations-assigned-teacher">Teacher Portal Operations (Assigned Teacher)<a class="headerlink" href="#teacher-portal-operations-assigned-teacher" title="Permanent link">&para;</a></h2>
+<p>When an <strong>Assigned Teacher</strong> (e.g., Ana Cruz, <code>username: ana.cruz</code>) signs in for the first time, FSLearn displays a <strong>4-step Welcome Walkthrough</strong> modal. After dismissing the walkthrough, the teacher uses three sidebar modules — <strong>FSL Lessons</strong>, <strong>Classroom Students</strong>, and <strong>Sign and Spell</strong> — plus <strong>Profile</strong> and <strong>Logout</strong>.</p>
+<h3 id="presenting-fsl-curriculum-lessons-slide-view">Presenting FSL Curriculum Lessons (Slide View)<a class="headerlink" href="#presenting-fsl-curriculum-lessons-slide-view" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Click <strong>FSL Lessons</strong> in the left sidebar to open the <strong>Filipino Sign Language Curriculum</strong> displaying <strong>Alphabet Level (26 Lessons)</strong>, <strong>Basic Level (153/160 Lessons)</strong>, and <strong>Intermediate Level (102 Lessons)</strong>.</li>
+<li>Click <strong>View Lessons &rarr;</strong> on any level card to open the <strong>Slide View</strong> with a scrollable thumbnail strip on the left, live sign language GIF demonstration, description, <strong>Teaching Tip</strong> callout, navigation chevrons, and the <strong>Present</strong> button for full-screen classroom projection.</li>
+</ol>
+<figure class="fsl-figure">
+<p><img alt="Teacher Filipino Sign Language Curriculum" src="../assets/images/fig11-teacher-fsl-curriculum.png" /></p>
+<figcaption>Figure 11: Teacher Filipino Sign Language Curriculum showing Alphabet, Basic, and Intermediate level cards.</figcaption>
+</figure>
+<figure class="fsl-figure">
+<p><img alt="Alphabet Level Lessons Slide View" src="../assets/images/fig12-alphabet-slide-view.png" /></p>
+<figcaption>Figure 12: Alphabet Level Lessons Slide View displaying thumbnail pane, animated Letter A GIF, Teaching Tip, and Present button.</figcaption>
+</figure>
+<h3 id="monitoring-assigned-learners-and-student-progress-details">Monitoring Assigned Learners and Student Progress Details<a class="headerlink" href="#monitoring-assigned-learners-and-student-progress-details" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Click <strong>Classroom Students</strong> in the left sidebar to view the learners assigned to you for the active school year (e.g., Chloe Manalo under Ana Cruz) with live <strong>Alphabet</strong>, <strong>Basic</strong>, and <strong>Intermediate</strong> completion bars.</li>
+<li>Click any learner row to open <strong>Student Progress Detail</strong> showing <strong>OVERALL PROGRESS (%)</strong>, <strong>COMPLETED LESSONS</strong>, <strong>COMPLETED LEVELS</strong>, and per-level <strong>Learning Progress</strong> rows with <strong>View</strong> buttons to inspect lesson details and assessment history.</li>
+</ol>
+<figure class="fsl-figure">
+<p><img alt="Teacher Classroom Students Roster" src="../assets/images/fig13-teacher-classroom-students.png" /></p>
+<figcaption>Figure 13: Teacher Classroom Students roster listing assigned learners and live level completion bars (read-only account monitoring).</figcaption>
+</figure>
+<figure class="fsl-figure">
+<p><img alt="Student Progress Detail View" src="../assets/images/fig14-student-progress-detail.png" /></p>
+<figcaption>Figure 14: Student Progress Detail view showing Chloe Manalo's overall progress (73%), completed lessons (211/288), and per-level drill-down.</figcaption>
+</figure>
+<h3 id="live-sign-spell-practice-workspace">Live Sign &amp; Spell Practice Workspace<a class="headerlink" href="#live-sign-spell-practice-workspace" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Click <strong>Sign and Spell</strong> in the left sidebar and grant browser webcam permission when prompted.</li>
+<li>Type a target word or sentence (up to <strong>60 characters</strong>, e.g., <code>HELLO</code>) in the <strong>WORD OR SENTENCE</strong> box and click <strong>Confirm</strong>.</li>
+<li>Perform each FSL alphabet sign in front of the camera; MediaPipe extracts <strong>63 normalized hand-landmark coordinates</strong> and the FastAPI Random Forest classifier recognizes each letter across the <strong>SPELLING TARGET</strong> tiles.</li>
+</ol>
+<figure class="fsl-figure">
+<p><img alt="Teacher Sign and Spell Workspace" src="../assets/images/fig15-teacher-sign-and-spell.png" /></p>
+<figcaption>Figure 15: Teacher Sign and Spell workspace displaying target phrase input (Max 60 chars) and letter spelling tiles (H E L L O).</figcaption>
+</figure>
+<h3 id="updating-teacher-profile">Updating Teacher Profile<a class="headerlink" href="#updating-teacher-profile" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Click your name button at the bottom-left of the sidebar (<strong>Ana Cruz</strong>) to open <strong>Profile Settings</strong>.</li>
+<li>Click <strong>Change Photo</strong> to upload an avatar, update <strong>First / Middle / Last Name</strong> and click <strong>Save Profile Changes</strong>, or click <strong>Change Password</strong> under <strong>Security &amp; Password</strong>.</li>
+</ol>
+<figure class="fsl-figure">
+<p><img alt="Teacher Profile Settings" src="../assets/images/fig16-teacher-profile-settings.png" /></p>
+<figcaption>Figure 16: Teacher Profile Settings for updating profile photo, personal name, and password.</figcaption>
+</figure>
+<hr />
+<h2 id="learner-portal-operations-elementary-and-high-school">Learner Portal Operations (Elementary and High School)<a class="headerlink" href="#learner-portal-operations-elementary-and-high-school" title="Permanent link">&para;</a></h2>
+<p>Learners sign in using credentials created by the Principal and access two streamlined sidebar sections: <strong>FSL Lessons</strong> and <strong>My Assessments</strong>, plus <strong>Profile Settings</strong>. Regardless of Elementary or High School classification, all learners follow a common progressive learning sequence (<strong>Alphabet &rarr; Basic &rarr; Intermediate</strong>) and must achieve a <strong>perfect 100% score</strong> on each category assessment to unlock the next category or level.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Students can belong to only one classroom at a time. If a student transfers to a new classroom, their previous teacher must remove them before the new teacher can enroll them.</p>
+<p>Every level and category enforces <strong>100% assessment mastery progression</strong> so learners build solid retention before advancing.</p>
 </div>
-<h2 id="accessing-the-platform-and-logging-in">Accessing the Platform and Logging In<a class="headerlink" href="#accessing-the-platform-and-logging-in" title="Permanent link">&para;</a></h2>
-<p>All users access the application through the centralized sign-in interface. Follow these steps:</p>
+<h3 id="fsl-learning-levels-and-progressive-category-unlocking">FSL Learning Levels and Progressive Category Unlocking<a class="headerlink" href="#fsl-learning-levels-and-progressive-category-unlocking" title="Permanent link">&para;</a></h3>
 <ol>
 <li>
-<p>Open your web browser and navigate to the application login page: <code>http://localhost/fsl_learn/frontend/login.html</code></p>
+<p>After signing in (e.g., <code>chloe.manalo</code> or <code>christian.velasco</code>), <strong>FSL Learning Levels</strong> displays <strong>Alphabet Level (26 Lessons)</strong>, <strong>Basic Level (160 Lessons)</strong>, and <strong>Intermediate Level (102 Lessons)</strong>. Levels remain locked until the prior level and its assessment are passed with <strong>100%</strong>.</p>
+<p><figure class="fsl-figure" markdown="1">
+<img alt="Learner FSL Learning Levels Locked" src="../assets/images/fig17-learner-levels-locked.png" />
+<figcaption>Figure 17: Learner FSL Learning Levels (Chloe Manalo) showing Alphabet completed (100%) while Basic &amp; Intermediate remain locked pending 100% Alphabet Assessment.</figcaption>
+</figure></p>
+<p><figure class="fsl-figure" markdown="1">
+<img alt="Learner FSL Learning Levels Basic Unlocked" src="../assets/images/fig18-learner-levels-basic-unlocked.png" />
+<figcaption>Figure 18: Learner FSL Learning Levels (Christian Velasco) showing Basic Level unlocked after passing the Alphabet Assessment with 100%.</figcaption>
+</figure></p>
 </li>
 <li>
-<p>The login screen presents two role tabs: <strong>Student</strong> and <strong>Teacher</strong>:</p>
-<ul>
-<li>To log in as a student, click the <strong>Student</strong> tab.</li>
-<li>To log in as a teacher or principal, click the <strong>Teacher</strong> tab.</li>
-</ul>
+<p>Click <strong>Alphabet Level</strong> and select <strong>Letter A</strong> to study the live sign GIF on the left and practice live hand signing on the right <strong>Sign &amp; Practice</strong> webcam panel.</p>
+<p><figure class="fsl-figure" markdown="1">
+<img alt="Alphabet Level Lesson 1 Letter A" src="../assets/images/fig19-learner-alphabet-lesson-a.png" />
+<figcaption>Figure 19: Alphabet Level Lesson 1 (Letter A) displaying live sign animation on the left and webcam Sign &amp; Practice recognition panel on the right.</figcaption>
+</figure></p>
 </li>
 <li>
-<p>Enter your assigned <strong>Username</strong> and <strong>Password</strong>.</p>
-</li>
-<li>
-<p>Click the <strong>Login</strong> (or <strong>Sign In</strong>) button.</p>
-</li>
-<li>
-<p>Upon successful authentication, students are directed to <code>student.html</code>, while teachers and principals are routed to <code>teacher.html</code>.</p>
+<p>Once <strong>Basic Level</strong> is unlocked, click <strong>Basic Level</strong> to browse its <strong>15 categories</strong> (Numbers through H Questions). Use the <strong>Focus Mode</strong> toggle for distraction-free carousel navigation; cards display <strong>Passed (100%)</strong>, <strong>Challenge Ready!</strong>, or <strong>Locked</strong> states.</p>
+<p><figure class="fsl-figure" markdown="1">
+<img alt="Basic Level Categories Grid" src="../assets/images/fig20-learner-basic-categories.png" />
+<figcaption>Figure 20: Basic Level Categories grid displaying Focus Mode toggle alongside Passed (Numbers), Challenge Ready (Colors), and Locked category states.</figcaption>
+</figure></p>
 </li>
 </ol>
-<h2 id="teacher-account-registration">Teacher Account Registration<a class="headerlink" href="#teacher-account-registration" title="Permanent link">&para;</a></h2>
-<p>New teachers must register an account using a valid <strong>Teacher Registration Code</strong> generated by the School Principal:</p>
+<h3 id="4-step-interactive-lesson-flow-word-image-sign-language-activity">4-Step Interactive Lesson Flow (Word &rarr; Image &rarr; Sign Language &rarr; Activity)<a class="headerlink" href="#4-step-interactive-lesson-flow-word-image-sign-language-activity" title="Permanent link">&para;</a></h3>
 <ol>
+<li>Open an unlocked category (e.g., <strong>Numbers</strong>) and select <strong>Lesson 1 (One / Isa)</strong>.</li>
 <li>
-<p>Navigate to the login page (<code>login.html</code>) and select the <strong>Teacher</strong> tab.</p>
+<p><strong>Step 1 — WORD</strong>: Review the vocabulary term in English (<strong>ONE</strong>) and Filipino (<strong>ISA</strong>), then click <strong>Next</strong>.</p>
+<p><figure class="fsl-figure" markdown="1">
+<img alt="Basic Level Lesson Step 1 WORD" src="../assets/images/fig21-learner-basic-step1-word.png" />
+<figcaption>Figure 21: Basic Level Lesson Step 1 (WORD) presenting English (ONE) and Filipino (ISA) bilingual vocabulary cards.</figcaption>
+</figure></p>
 </li>
 <li>
-<p>In the registration form (or by toggling to the register view), complete the required fields:</p>
-<ul>
-<li><strong>First Name</strong> and <strong>Last Name</strong> (combined into Full Name)</li>
-<li><strong>Username</strong> (3 to 30 characters; letters, numbers, underscores, dots, or hyphens)</li>
-<li><strong>Email Address</strong> (optional, for contact records)</li>
-<li><strong>Password</strong> (minimum of 6 characters)</li>
-<li><strong>Confirm Password</strong> (must match password exactly)</li>
-<li><strong>Teacher Registration Code</strong> (16-character code in the format <code>FSL-XXXXXXXX-XXXXXXXX</code>)</li>
-</ul>
+<p><strong>Step 2 — IMAGE &amp; Step 3 — SIGN LANGUAGE</strong>: Observe the visual concept illustration, then watch the live FSL demonstration GIF (<strong>Now, Sign It!</strong>) alongside the bilingual word summary, and click <strong>Start Activity</strong>.</p>
+<p><figure class="fsl-figure" markdown="1">
+<img alt="Basic Level Lesson Step 3 SIGN LANGUAGE" src="../assets/images/fig22-learner-basic-step3-sign.png" />
+<figcaption>Figure 22: Basic Level Lesson Step 3 (SIGN LANGUAGE) displaying the 4-step stepper, English/Filipino word card, animated sign GIF, and Start Activity button.</figcaption>
+</figure></p>
 </li>
 <li>
-<p>Click the <strong>Create Teacher Account</strong> button.</p>
-</li>
-<li>
-<p>The system validates the code against the database. If the code is active and unredeemed, your teacher account is created immediately and you are logged in to the Teacher Dashboard.</p>
+<p><strong>Step 4 — ACTIVITY</strong>: Complete the interactive exercise to mark the lesson <strong>Mastered</strong> and unlock the next lesson or category assessment.</p>
 </li>
 </ol>
-<h2 id="teacher-classroom-management">Teacher Classroom Management<a class="headerlink" href="#teacher-classroom-management" title="Permanent link">&para;</a></h2>
-<p>Teachers organize their learners into distinct classrooms.</p>
-<h3 id="creating-a-classroom">Creating a Classroom<a class="headerlink" href="#creating-a-classroom" title="Permanent link">&para;</a></h3>
-<p>Follow these steps to establish a new classroom:</p>
+<h3 id="my-assessments-attempt-history-and-learner-profile">My Assessments, Attempt History, and Learner Profile<a class="headerlink" href="#my-assessments-attempt-history-and-learner-profile" title="Permanent link">&para;</a></h3>
 <ol>
-<li>
-<p>Log in to the Teacher Dashboard (<code>teacher.html</code>).</p>
-</li>
-<li>
-<p>Click <strong>Classrooms</strong> in the left sidebar navigation (<code>data-view="students"</code>).</p>
-</li>
-<li>
-<p>Click the <strong>Create New Classroom</strong> button (<code>openCreateModal()</code>).</p>
-</li>
-<li>
-<p>In the modal dialog:</p>
-<ul>
-<li>Enter the <strong>Classroom Name</strong> (e.g., <code>Grade 1 - Daisy</code>).</li>
-<li>Enter a brief <strong>Description</strong> (optional).</li>
-</ul>
-</li>
-<li>
-<p>Click <strong>Create Classroom</strong>.</p>
-</li>
-<li>
-<p>The system generates a unique 6-character alphanumeric <strong>Classroom Code</strong> (e.g., <code>QPELNG</code>) and displays the classroom in your directory.</p>
-</li>
+<li>Click <strong>My Assessments</strong> in the left sidebar to view <strong>Alphabet Assessment</strong>, <strong>Basic Category Assessments</strong>, and <strong>Intermediate Category Assessments</strong> with passed and recorded counts.</li>
+<li>Click any assessment card (e.g., <strong>Numbers</strong>) to open its <strong>Assessment History</strong> modal showing <strong>LATEST SCORE</strong>, <strong>BEST SCORE</strong>, <strong>TOTAL ATTEMPTS</strong>, <strong>Passing Requirement (100%)</strong>, and individual recorded attempts.</li>
+<li>Click your profile button at the bottom-left (e.g., <strong>Chloe Manalo</strong>) to open <strong>Profile Settings</strong>, update your profile photo via <strong>Change photo</strong>, or review your read-only <strong>Full Name</strong> and <strong>Username</strong>.</li>
 </ol>
-<h3 id="managing-classroom-details">Managing Classroom Details<a class="headerlink" href="#managing-classroom-details" title="Permanent link">&para;</a></h3>
-<p>Follow these steps to update or inspect a classroom:</p>
-<ol>
-<li>
-<p>In the <strong>Classrooms</strong> list, click on any classroom card to open its detail view.</p>
-</li>
-<li>
-<p>To update the name or description, click the edit icon, update the fields, and click <strong>Save Changes</strong>.</p>
-</li>
-<li>
-<p>To view enrolled learners, scroll down to the <strong>Classroom Learners</strong> table.</p>
-</li>
-</ol>
-<div class="admonition warning">
-<p class="admonition-title">Warning</p>
-<p>Deleting a classroom is irreversible. Deleting a classroom permanently disassociates its enrolled students and deletes classroom-specific quiz results. Always ensure student records are backed up before removing a classroom.</p>
-</div>
-<h2 id="enrolling-and-managing-learners">Enrolling and Managing Learners<a class="headerlink" href="#enrolling-and-managing-learners" title="Permanent link">&para;</a></h2>
-<p>Teachers create student accounts directly inside their classrooms. Students do not self-register on the public landing page.</p>
-<h3 id="adding-a-new-student-to-a-classroom">Adding a New Student to a Classroom<a class="headerlink" href="#adding-a-new-student-to-a-classroom" title="Permanent link">&para;</a></h3>
-<p>Follow these steps to create and enroll a new student account:</p>
-<ol>
-<li>
-<p>In the Teacher Dashboard, select <strong>Classrooms</strong> and click your desired classroom.</p>
-</li>
-<li>
-<p>Click the <strong>Add Learner</strong> button to launch the student creation modal.</p>
-</li>
-<li>
-<p>Complete the learner profile details:</p>
-<ul>
-<li><strong>Full Name</strong> (e.g., <code>Marian Marchan</code>)</li>
-<li><strong>Username</strong> (e.g., <code>marian10949</code>)</li>
-<li><strong>Password</strong> (temporary password for the pupil, at least 6 characters)</li>
-<li><strong>Age</strong> (e.g., <code>10</code>)</li>
-<li><strong>Gender</strong> (select <code>Boy</code>, <code>Girl</code>, <code>Male</code>, <code>Female</code>, or <code>Other</code>)</li>
-</ul>
-</li>
-<li>
-<p>Click <strong>Save Learner</strong>.</p>
-</li>
-<li>
-<p>The student is created in the database, assigned the <code>student</code> role, and enrolled into your classroom. Provide the username and temporary password to the student or their guardian.</p>
-</li>
-</ol>
-<h3 id="enrolling-an-existing-learner">Enrolling an Existing Learner<a class="headerlink" href="#enrolling-an-existing-learner" title="Permanent link">&para;</a></h3>
-<p>Follow these steps to link a student account to your classroom:</p>
-<ol>
-<li>
-<p>If the pupil already has an account in the system and is not currently enrolled in any other classroom, open your classroom and click <strong>Enroll Existing Learner</strong>.</p>
-</li>
-<li>
-<p>Select or search for the learner by username or name.</p>
-</li>
-<li>
-<p>Click <strong>Confirm Enrollment</strong>. If the student is already enrolled in another classroom, an alert will notify you to resolve the transfer with the previous teacher first.</p>
-</li>
-</ol>
-<h2 id="student-learning-experience">Student Learning Experience<a class="headerlink" href="#student-learning-experience" title="Permanent link">&para;</a></h2>
-<p>Students use the <strong>FSL Lessons</strong> portal to study Filipino Sign Language vocabulary:</p>
-<ol>
-<li>
-<p>Log in as a student on <code>login.html</code>.</p>
-</li>
-<li>
-<p>Click <strong>FSL Lessons</strong> (<code>data-view="learn"</code>) in the left sidebar or bottom mobile bar.</p>
-</li>
-<li>
-<p>The screen presents three progressive learning tiers:</p>
-<ul>
-<li><strong>Alphabet</strong>: 26 letters of the FSL alphabet.</li>
-<li><strong>Basic Vocabulary</strong>: 15 categories (Numbers, Colors, Fruits, Vegetables, Animals, Food, etc.).</li>
-<li><strong>Intermediate Vocabulary</strong>: 9 categories (Occupations, Transportation, Emergencies, Community, etc.).</li>
-</ul>
-</li>
-<li>
-<p>Click on a level, then select a category card (e.g., <code>Colors</code> or <code>Everyday Greetings</code>).</p>
-</li>
-<li>
-<p>Click on an individual lesson card to open the <strong>Lesson Viewer</strong>:</p>
-<ul>
-<li>Observe the high-definition animated sign demonstration GIF.</li>
-<li>Read the English and Filipino vocabulary term.</li>
-<li>Review the descriptive signing instructions and <strong>Helpful Tips</strong>.</li>
-</ul>
-</li>
-<li>
-<p>Practice the sign with your hand.</p>
-</li>
-<li>
-<p>Click the <strong>Mark Lesson as Complete</strong> button. The system updates your progress bar and awards completion credit.</p>
-</li>
-</ol>
-<h2 id="taking-module-mastery-quizzes">Taking Module Mastery Quizzes<a class="headerlink" href="#taking-module-mastery-quizzes" title="Permanent link">&para;</a></h2>
-<p>Each learning level and category includes multiple-choice quizzes to evaluate sign comprehension:</p>
-<ol>
-<li>
-<p>Navigate to <strong>FSL Lessons</strong> and scroll to the bottom of the module or category to find the quiz banner (e.g., <strong>Alphabet Mastery Quiz</strong>).</p>
-</li>
-<li>
-<p>Click <strong>Start Quiz</strong>.</p>
-</li>
-<li>
-<p>Read the prompt and examine the displayed sign image or question term.</p>
-</li>
-<li>
-<p>Click one of the multiple-choice options.</p>
-</li>
-<li>
-<p>The animated <strong>Feedback Tray</strong> slides up from the bottom of the screen:</p>
-<ul>
-<li>A green tray with a checkmark indicates a <strong>Correct</strong> response.</li>
-<li>A red tray indicates an <strong>Incorrect</strong> response and highlights the correct sign.</li>
-</ul>
-</li>
-<li>
-<p>Click <strong>Continue</strong> to move to the next question.</p>
-</li>
-<li>
-<p>Upon answering all questions, the quiz completion summary appears, displaying your total points, total questions, and percentage score.</p>
-</li>
-<li>
-<p>Scores meeting or exceeding 70% earn passing status and are recorded in the database under <code>quiz_results</code>.</p>
-</li>
-</ol>
-<h2 id="teacher-sign-spell-live-alphabet-recognition">Teacher "Sign &amp; Spell" Live Alphabet Recognition<a class="headerlink" href="#teacher-sign-spell-live-alphabet-recognition" title="Permanent link">&para;</a></h2>
-<p>Teachers can demonstrate and practice signs live in front of the class using the integrated AI computer vision tool:</p>
-<ol>
-<li>
-<p>Log in to the Teacher Dashboard (<code>teacher.html</code>).</p>
-</li>
-<li>
-<p>Click <strong>Sign and Spell</strong> in the sidebar navigation (<code>data-view="sign-spell"</code>).</p>
-</li>
-<li>
-<p>Click the <strong>Start Camera</strong> button. When prompted by your browser, click <strong>Allow</strong> to grant webcam access.</p>
-</li>
-<li>
-<p>Position yourself so your upper body and hands are visible inside the video frame.</p>
-</li>
-<li>
-<p>Raise your dominant hand facing the camera. The MediaPipe hand tracker draws landmark connections across your hand joints.</p>
-</li>
-<li>
-<p>Form an FSL alphabet letter (e.g., <code>A</code>, <code>B</code>, or <code>C</code>).</p>
-</li>
-<li>
-<p>The system transmits the 63 normalized coordinates to the local ML service (<code>http://127.0.0.1:8000/api/recognize</code>).</p>
-</li>
-<li>
-<p>The predicted letter and confidence score appear in real time on the live recognition display.</p>
-</li>
-<li>
-<p>To conclude the demonstration, click <strong>Stop Camera</strong>.</p>
-</li>
-</ol>
-<p>Below is a sample API request payload transmitted to the machine learning service during recognition:</p>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="p">{</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">  </span><span class="nt">"landmarks"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="mf">0.542</span><span class="p">,</span><span class="w"> </span><span class="mf">0.721</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.001</span><span class="p">,</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">    </span><span class="mf">0.498</span><span class="p">,</span><span class="w"> </span><span class="mf">0.684</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.015</span><span class="p">,</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">    </span><span class="mf">0.472</span><span class="p">,</span><span class="w"> </span><span class="mf">0.612</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.024</span><span class="p">,</span>
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="w">    </span><span class="mf">0.461</span><span class="p">,</span><span class="w"> </span><span class="mf">0.545</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.031</span><span class="p">,</span>
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">    </span><span class="mf">0.450</span><span class="p">,</span><span class="w"> </span><span class="mf">0.490</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.038</span><span class="p">,</span>
-</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">    </span><span class="mf">0.512</span><span class="p">,</span><span class="w"> </span><span class="mf">0.485</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.012</span><span class="p">,</span>
-</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="w">    </span><span class="mf">0.518</span><span class="p">,</span><span class="w"> </span><span class="mf">0.420</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.022</span><span class="p">,</span>
-</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="w">    </span><span class="mf">0.522</span><span class="p">,</span><span class="w"> </span><span class="mf">0.380</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.029</span><span class="p">,</span>
-</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="w">    </span><span class="mf">0.525</span><span class="p">,</span><span class="w"> </span><span class="mf">0.345</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.035</span><span class="p">,</span>
-</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="w">    </span><span class="mf">0.545</span><span class="p">,</span><span class="w"> </span><span class="mf">0.495</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.010</span><span class="p">,</span>
-</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="w">    </span><span class="mf">0.552</span><span class="p">,</span><span class="w"> </span><span class="mf">0.435</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.020</span><span class="p">,</span>
-</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="w">    </span><span class="mf">0.556</span><span class="p">,</span><span class="w"> </span><span class="mf">0.395</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.027</span><span class="p">,</span>
-</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a><span class="w">    </span><span class="mf">0.558</span><span class="p">,</span><span class="w"> </span><span class="mf">0.360</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.033</span><span class="p">,</span>
-</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="w">    </span><span class="mf">0.575</span><span class="p">,</span><span class="w"> </span><span class="mf">0.515</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.012</span><span class="p">,</span>
-</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="w">    </span><span class="mf">0.582</span><span class="p">,</span><span class="w"> </span><span class="mf">0.465</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.021</span><span class="p">,</span>
-</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="w">    </span><span class="mf">0.585</span><span class="p">,</span><span class="w"> </span><span class="mf">0.430</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.028</span><span class="p">,</span>
-</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="w">    </span><span class="mf">0.587</span><span class="p">,</span><span class="w"> </span><span class="mf">0.400</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.034</span><span class="p">,</span>
-</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a><span class="w">    </span><span class="mf">0.605</span><span class="p">,</span><span class="w"> </span><span class="mf">0.545</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.015</span><span class="p">,</span>
-</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a><span class="w">    </span><span class="mf">0.615</span><span class="p">,</span><span class="w"> </span><span class="mf">0.505</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.024</span><span class="p">,</span>
-</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a><span class="w">    </span><span class="mf">0.620</span><span class="p">,</span><span class="w"> </span><span class="mf">0.475</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.030</span><span class="p">,</span>
-</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a><span class="w">    </span><span class="mf">0.622</span><span class="p">,</span><span class="w"> </span><span class="mf">0.450</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.035</span>
-</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a><span class="w">  </span><span class="p">]</span>
-</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a><span class="p">}</span>
-</span></code></pre></div>
-<h2 id="principal-code-generator">Principal Code Generator<a class="headerlink" href="#principal-code-generator" title="Permanent link">&para;</a></h2>
-<p>The School Principal is the sole authority permitted to issue Teacher Registration Codes:</p>
-<ol>
-<li>
-<p>Log in with the protected Principal account (<code>username: principal</code>).</p>
-</li>
-<li>
-<p>Click <strong>Code Generator</strong> in the sidebar navigation (<code>data-view="code"</code>).</p>
-</li>
-<li>
-<p>In the security check modal, re-enter your <strong>Principal Password</strong> to confirm your identity.</p>
-</li>
-<li>
-<p>Select the code <strong>Expiration Window</strong>:</p>
-<ul>
-<li><code>24 Hours</code></li>
-<li><code>7 Days</code></li>
-<li><code>30 Days</code></li>
-</ul>
-</li>
-<li>
-<p>Click <strong>Generate Code</strong>.</p>
-</li>
-<li>
-<p>The system creates a new 16-character code (e.g., <code>FSL-3A9F1C2B-E04D7A6F</code>) and adds it to the <strong>Active Registration Codes</strong> table.</p>
-</li>
-<li>
-<p>Click the <strong>Copy Code</strong> button next to the entry to copy it to your clipboard and deliver it to the onboarding teacher.</p>
-</li>
-</ol>
-<h2 id="principal-reports-school-analytics">Principal Reports &amp; School Analytics<a class="headerlink" href="#principal-reports-school-analytics" title="Permanent link">&para;</a></h2>
-<p>The Principal monitors school-wide learning metrics and generates printable documentation for school records:</p>
-<ol>
-<li>
-<p>In the Principal Dashboard, click <strong>Report</strong> in the sidebar navigation (<code>data-view="report"</code>).</p>
-</li>
-<li>
-<p>Select one of the three primary report types:</p>
-<ul>
-<li><strong>Teachers Report</strong>: List of registered teachers, assigned classrooms, and total enrolled pupils.</li>
-<li><strong>Students Report</strong>: Roster of students with completed lesson counts, average quiz scores, and last active dates.</li>
-<li><strong>Overall Learning Progress Report</strong>: School-wide breakdown across Alphabet, Basic, and Intermediate categories.</li>
-</ul>
-</li>
-<li>
-<p>Use the top filter controls to narrow data by <strong>School Year</strong>, <strong>Grade Level</strong>, or <strong>Section</strong>.</p>
-</li>
-<li>
-<p>To save an official copy, click <strong>Export PDF</strong>. The browser compiles the report using jsPDF and AutoTable and initiates an immediate file download.</p>
-</li>
-<li>
-<p>To export raw spreadsheet data, click <strong>Export CSV</strong>.</p>
-</li>
-</ol>
-<h2 id="profile-management-and-logging-out">Profile Management and Logging Out<a class="headerlink" href="#profile-management-and-logging-out" title="Permanent link">&para;</a></h2>
-<p>Users can update their personal profile information and terminate sessions securely.</p>
-<h3 id="updating-profile-details">Updating Profile Details<a class="headerlink" href="#updating-profile-details" title="Permanent link">&para;</a></h3>
-<p>Follow these steps to modify your user account:</p>
-<ol>
-<li>
-<p>Click the <strong>Profile</strong> button at the bottom of the sidebar.</p>
-</li>
-<li>
-<p>Update your <strong>Full Name</strong> or contact <strong>Email</strong>.</p>
-</li>
-<li>
-<p>To upload a personal picture, click <strong>Upload Avatar</strong>, select a JPEG or PNG image from your computer, and save.</p>
-</li>
-<li>
-<p>To change your password, enter your current password, type your new password, and click <strong>Update Password</strong>.</p>
-</li>
-</ol>
-<h3 id="logging-out">Logging Out<a class="headerlink" href="#logging-out" title="Permanent link">&para;</a></h3>
-<p>Follow these steps to end your session:</p>
-<ol>
-<li>
-<p>Click the <strong>Logout</strong> button located in the sidebar or mobile menu.</p>
-</li>
-<li>
-<p>In the <strong>Log Out?</strong> confirmation modal, click <strong>Log Out</strong> to confirm.</p>
-</li>
-<li>
-<p>The platform clears session tokens and redirects you to <code>login.html</code>.</p>
-</li>
-</ol>
-<p>For assistance troubleshooting common login or runtime errors, see the <a href="../troubleshooting/">Troubleshooting Guide</a>.</p>
+<figure class="fsl-figure">
+<p><img alt="Learner My Assessments Dashboard" src="../assets/images/fig23-learner-my-assessments.png" /></p>
+<figcaption>Figure 23: Learner My Assessments dashboard grouping Alphabet, Basic Category, and Intermediate Category assessment progress.</figcaption>
+</figure>
+<figure class="fsl-figure">
+<p><img alt="Numbers Assessment History Modal" src="../assets/images/fig24-learner-assessment-history.png" /></p>
+<figcaption>Figure 24: Numbers Assessment History modal displaying Latest Score (10/10 — 100%), Best Score, Total Attempts, and Passed status.</figcaption>
+</figure>
+<figure class="fsl-figure">
+<p><img alt="Learner Profile Settings" src="../assets/images/fig25-learner-profile-settings.png" /></p>
+<figcaption>Figure 25: Learner Profile Settings displaying Change photo button, read-only Full Name/Username, and encrypted password notice.</figcaption>
+</figure>
+<p>For Principal administration workflows including School Years, Teacher Registration Codes, and Learner CRUD, continue to <a href="../administration/">Administration</a>.</p>
 
 
 
@@ -1256,6 +1124,46 @@
       
         <footer class="md-footer">
   
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../installation/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Installation &amp; Setup">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Installation & Setup
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../administration/" class="md-footer__link md-footer__link--next" aria-label="Next: Administration">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Administration
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
       <div class="md-copyright">
@@ -1281,7 +1189,7 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.sections", "navigation.top", "search.suggest", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>

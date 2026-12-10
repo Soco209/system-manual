@@ -1,0 +1,1034 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Official System User Manual for FSLearn — Filipino Sign Language Vocabulary & Assessment Platform (Version 2.0.0)">
+      
+      
+        <meta name="author" content="Marian G. Marchan, Raymart T. Upao, Anjo A. Fernandez">
+      
+      
+      
+        <link rel="prev" href="../usage/">
+      
+      
+        <link rel="next" href="../troubleshooting/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Administration - FSLearn User Manual</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/print-site.css">
+    
+      <link rel="stylesheet" href="../css/print-site-material.css">
+    
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#administration-and-account-management" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="FSLearn User Manual" class="md-header__button md-logo" aria-label="FSLearn User Manual" data-md-component="logo">
+      
+  <img src="../assets/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            FSLearn User Manual
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Administration
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="FSLearn User Manual" class="md-nav__button md-logo" aria-label="FSLearn User Manual" data-md-component="logo">
+      
+  <img src="../assets/logo.svg" alt="logo">
+
+    </a>
+    FSLearn User Manual
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home & Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation & Setup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../usage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User Operations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Administration
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Administration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#creating-and-managing-school-years-principal-only" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating and Managing School Years (Principal Only)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#registering-teachers-and-assigning-learners-principal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Registering Teachers and Assigning Learners (Principal)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Registering Teachers and Assigning Learners (Principal)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#generating-teacher-registration-codes-and-viewing-code-history" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Generating Teacher Registration Codes and Viewing Code History
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#assigning-and-removing-learners-under-a-teacher" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Assigning and Removing Learners Under a Teacher
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#creating-updating-resetting-password-transitioning-and-deleting-learners-principal-only" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating, Updating, Resetting Password, Transitioning, and Deleting Learners (Principal Only)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Creating, Updating, Resetting Password, Transitioning, and Deleting Learners (Principal Only)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#creating-and-enrolling-a-new-learner-account" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating and Enrolling a New Learner Account
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#editing-a-learners-name-and-resetting-password" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Editing a Learner's Name and Resetting Password
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#transitioning-to-high-school-marking-as-graduated-and-deleting-a-learner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Transitioning to High School, Marking as Graduated, and Deleting a Learner
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#summary-of-account-crud-operations-by-role" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Summary of Account CRUD Operations by Role
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#routine-maintenance-tasks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Routine Maintenance Tasks
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Support & Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#creating-and-managing-school-years-principal-only" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating and Managing School Years (Principal Only)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#registering-teachers-and-assigning-learners-principal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Registering Teachers and Assigning Learners (Principal)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Registering Teachers and Assigning Learners (Principal)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#generating-teacher-registration-codes-and-viewing-code-history" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Generating Teacher Registration Codes and Viewing Code History
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#assigning-and-removing-learners-under-a-teacher" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Assigning and Removing Learners Under a Teacher
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#creating-updating-resetting-password-transitioning-and-deleting-learners-principal-only" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating, Updating, Resetting Password, Transitioning, and Deleting Learners (Principal Only)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Creating, Updating, Resetting Password, Transitioning, and Deleting Learners (Principal Only)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#creating-and-enrolling-a-new-learner-account" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating and Enrolling a New Learner Account
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#editing-a-learners-name-and-resetting-password" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Editing a Learner's Name and Resetting Password
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#transitioning-to-high-school-marking-as-graduated-and-deleting-a-learner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Transitioning to High School, Marking as Graduated, and Deleting a Learner
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#summary-of-account-crud-operations-by-role" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Summary of Account CRUD Operations by Role
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#routine-maintenance-tasks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Routine Maintenance Tasks
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="administration-and-account-management">Administration and Account Management<a class="headerlink" href="#administration-and-account-management" title="Permanent link">&para;</a></h1>
+<p>In the FSLearn Version 2.0.0 architecture, all <strong>School Year</strong>, <strong>Teacher Registration Code</strong>, <strong>Teacher-Learner Assignment</strong>, and <strong>Learner Account</strong> lifecycle operations (<strong>Create</strong>, <strong>Edit</strong>, <strong>Reset Password</strong>, <strong>Transition / Graduate</strong>, and <strong>Remove</strong>) are centralized under the <strong>Principal (System Administrator)</strong> portal to safeguard academic records.</p>
+<h2 id="creating-and-managing-school-years-principal-only">Creating and Managing School Years (Principal Only)<a class="headerlink" href="#creating-and-managing-school-years-principal-only" title="Permanent link">&para;</a></h2>
+<ol>
+<li>From <strong>School Administration &rarr; SCHOOL YEARS</strong>, click the <strong>+ CREATE NEW SCHOOL YEAR</strong> button.</li>
+<li>Select the target academic year from the <strong>School Year</strong> dropdown (e.g., <code>SY 2027-2028</code>) and click <strong>Create School Year</strong>.</li>
+<li>Only one school year can be <strong>Ongoing (active)</strong> at a time; completed school years are archived read-only while preserving all existing accounts, lesson progress, and assessment histories.</li>
+</ol>
+<figure class="fsl-figure">
+<p><img alt="Create New School Year Modal" src="../assets/images/fig26-create-school-year-modal.png" /></p>
+<figcaption>Figure 26: Create New School Year modal for establishing consecutive academic years.</figcaption>
+</figure>
+<h2 id="registering-teachers-and-assigning-learners-principal">Registering Teachers and Assigning Learners (Principal)<a class="headerlink" href="#registering-teachers-and-assigning-learners-principal" title="Permanent link">&para;</a></h2>
+<h3 id="generating-teacher-registration-codes-and-viewing-code-history">Generating Teacher Registration Codes and Viewing Code History<a class="headerlink" href="#generating-teacher-registration-codes-and-viewing-code-history" title="Permanent link">&para;</a></h3>
+<p>Teachers do not register freely. The Principal generates a single-use <strong>8-character alphanumeric registration code</strong> valid for <strong>5 minutes</strong>:</p>
+<ol>
+<li>From <strong>SY 2026–2027 Academic Summary</strong>, click <strong>Teacher &amp; Class Management</strong>.</li>
+<li>Click the <strong>+</strong> (<strong>Register Teacher</strong>) icon button in the left <strong>Teachers</strong> panel header to open the <strong>Register Teacher</strong> modal.</li>
+<li>Click <strong>Generate Code</strong> to generate a unique 8-character code valid for 5 minutes and share it privately with the teacher so they can sign up on the Login page's <strong>Teacher Join</strong> tab.</li>
+<li>Click <strong>Code History</strong> in the modal header to inspect previously generated codes and their <strong>Used / Expired</strong> statuses.</li>
+</ol>
+<figure class="fsl-figure">
+<p><img alt="Teacher and Class Management" src="../assets/images/fig27-teacher-class-management.png" /></p>
+<figcaption>Figure 27: Teacher &amp; Class Management showing the 29 Teachers list on the left and Available / Assigned Learners for Ana Cruz on the right.</figcaption>
+</figure>
+<figure class="fsl-figure">
+<p><img alt="Register Teacher Modal" src="../assets/images/fig28-register-teacher-modal.png" /></p>
+<figcaption>Figure 28: Register Teacher modal for generating a one-time 8-character registration code (5-minute validity).</figcaption>
+</figure>
+<figure class="fsl-figure">
+<p><img alt="Registration Code History Modal" src="../assets/images/fig29-registration-code-history.png" /></p>
+<figcaption>Figure 29: Registration Code History modal listing previously generated codes and their usage statuses.</figcaption>
+</figure>
+<h3 id="assigning-and-removing-learners-under-a-teacher">Assigning and Removing Learners Under a Teacher<a class="headerlink" href="#assigning-and-removing-learners-under-a-teacher" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Inside <strong>Teacher &amp; Class Management</strong>, select a teacher from the left <strong>Teachers</strong> list (e.g., Ana Cruz).</li>
+<li>To assign learners: Check one or more learners under <strong>Available Enrolled Learners</strong> and click <strong>Assign Selected</strong>.</li>
+<li>To unassign a learner: Click <strong>Remove Assignment</strong> beside an assigned learner under <strong>Learners Under &lt;Teacher&gt;</strong> to return them to the available pool for reassignment.</li>
+</ol>
+<h2 id="creating-updating-resetting-password-transitioning-and-deleting-learners-principal-only">Creating, Updating, Resetting Password, Transitioning, and Deleting Learners (Principal Only)<a class="headerlink" href="#creating-updating-resetting-password-transitioning-and-deleting-learners-principal-only" title="Permanent link">&para;</a></h2>
+<div class="admonition warning">
+<p class="admonition-title">Centralized Learner Management Policy</p>
+<p>Creating, editing, resetting passwords for, transitioning, and removing learner accounts are exclusively authorized for the <strong>Principal</strong> under <strong>Learner Management</strong>. Teacher endpoints block learner mutations (<code>HTTP 403</code>) so teachers focus on instruction and progress monitoring.</p>
+</div>
+<h3 id="creating-and-enrolling-a-new-learner-account">Creating and Enrolling a New Learner Account<a class="headerlink" href="#creating-and-enrolling-a-new-learner-account" title="Permanent link">&para;</a></h3>
+<ol>
+<li>From <strong>SY 2026–2027 Academic Summary</strong>, click <strong>Learner Management</strong> to view all enrolled learners grouped into <strong>Elementary Learners</strong>, <strong>High School Learners</strong>, and <strong>Graduated Learners</strong> (with global search by name or username).</li>
+<li>Click the <strong>Add Learner</strong> button at the top right to open the <strong>Add Learner</strong> modal.</li>
+<li>Enter <strong>First Name</strong>, <strong>Middle Name (Optional)</strong>, <strong>Last Name</strong>, choose <strong>Learner Classification</strong> (<code>Elementary</code> or <code>Transition to High School</code>), optionally upload a <strong>Profile Picture</strong>, and click <strong>Create &amp; Enroll</strong>.</li>
+<li>The system automatically generates a unique <strong>Username</strong> and initial <strong>Password</strong> and enrolls the learner in the active school year. Share the generated credentials with the learner/teacher and assign the learner to a teacher in <strong>Teacher &amp; Class Management</strong>.</li>
+</ol>
+<figure class="fsl-figure">
+<p><img alt="Principal Learner Management Directory" src="../assets/images/fig30-principal-learner-management.png" /></p>
+<figcaption>Figure 30: Principal Learner Management directory displaying Elementary, High School, and Graduated counts, search bar, Transition buttons, and Action icons.</figcaption>
+</figure>
+<figure class="fsl-figure">
+<p><img alt="Add Learner Modal" src="../assets/images/fig31-add-learner-modal.png" /></p>
+<figcaption>Figure 31: Add Learner modal for creating a learner account and enrolling them in SY 2026–2027.</figcaption>
+</figure>
+<h3 id="editing-a-learners-name-and-resetting-password">Editing a Learner's Name and Resetting Password<a class="headerlink" href="#editing-a-learners-name-and-resetting-password" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Locate the learner in <strong>Learner Management</strong> and click the pencil (<strong>Edit student</strong>) icon under <strong>ACTIONS</strong>.</li>
+<li>Update <strong>First Name</strong>, <strong>Middle Name (Optional)</strong>, or <strong>Last Name</strong> (<strong>Username</strong> is read-only to preserve login integrity) and click <strong>Save Changes</strong>.</li>
+<li>To reset a learner's password: Click the key (<strong>Reset password</strong>) icon under <strong>ACTIONS</strong>, enter and confirm the new password, and save.</li>
+</ol>
+<figure class="fsl-figure">
+<p><img alt="Edit Student Modal" src="../assets/images/fig32-edit-student-modal.png" /></p>
+<figcaption>Figure 32: Edit Student modal showing editable First, Middle, and Last Name fields with read-only username.</figcaption>
+</figure>
+<h3 id="transitioning-to-high-school-marking-as-graduated-and-deleting-a-learner">Transitioning to High School, Marking as Graduated, and Deleting a Learner<a class="headerlink" href="#transitioning-to-high-school-marking-as-graduated-and-deleting-a-learner" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p>To advance a learner's classification: Click <strong>Transition to High School</strong> (for Elementary learners) or <strong>Mark as Graduated</strong> (for High School learners) under the <strong>TRANSITION</strong> column. Review the <strong>Move Learner</strong> confirmation modal — which preserves the learner's existing account and full learning progress — and click <strong>Confirm</strong>.</p>
+<p><figure class="fsl-figure" markdown="1">
+<img alt="Move Learner to High School Confirmation Modal" src="../assets/images/fig33-move-learner-hs-modal.png" />
+<figcaption>Figure 33: Move Learner to High School confirmation modal preserving existing learner account and learning progress.</figcaption>
+</figure></p>
+</li>
+<li>
+<p>To delete a learner account: Click the red person-remove (<strong>Remove student</strong>) icon under <strong>ACTIONS</strong> and confirm. Deletion is automatically blocked whenever the learner already has recorded learning progress to protect school assessment records.</p>
+</li>
+</ol>
+<h2 id="summary-of-account-crud-operations-by-role">Summary of Account CRUD Operations by Role<a class="headerlink" href="#summary-of-account-crud-operations-by-role" title="Permanent link">&para;</a></h2>
+<p><em>Table 3: Account Creation, Update, Transition, and Deletion Workflows Summary</em></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Target Account</th>
+<th style="text-align: left;">Performed By</th>
+<th style="text-align: left;">Action</th>
+<th style="text-align: left;">Navigation Path &amp; Key Rules</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>School Year</strong></td>
+<td style="text-align: left;">Principal</td>
+<td style="text-align: left;">Create / Manage</td>
+<td style="text-align: left;">School Administration &rarr; SCHOOL YEARS &rarr; + CREATE NEW SCHOOL YEAR (1 ongoing SY at a time)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Teacher</strong></td>
+<td style="text-align: left;">Principal</td>
+<td style="text-align: left;">Issue Registration Code</td>
+<td style="text-align: left;">SY Overview &rarr; Teacher &amp; Class Management &rarr; + Register Teacher &rarr; Generate Code (8-char, 5-min TTL) / Code History</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Teacher</strong></td>
+<td style="text-align: left;">Teacher (Self)</td>
+<td style="text-align: left;">Create Account</td>
+<td style="text-align: left;">Login Page &rarr; Teacher Join tab &rarr; Enter name, username, password, and valid 8-char registration code</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Teacher</strong></td>
+<td style="text-align: left;">Teacher (Self)</td>
+<td style="text-align: left;">Update Name / Photo / Password</td>
+<td style="text-align: left;">Sidebar &rarr; Profile Settings &rarr; Edit Name/Photo or Change Password</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Learner</strong></td>
+<td style="text-align: left;">Principal</td>
+<td style="text-align: left;">Create &amp; Enroll</td>
+<td style="text-align: left;">SY Overview &rarr; Learner Management &rarr; Add Learner &rarr; Enter name &amp; classification (Elementary / High School) &rarr; Create &amp; Enroll</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Learner</strong></td>
+<td style="text-align: left;">Principal</td>
+<td style="text-align: left;">Assign / Remove Teacher</td>
+<td style="text-align: left;">Teacher &amp; Class Management &rarr; Select Teacher &rarr; Assign Selected / Remove Assignment</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Learner</strong></td>
+<td style="text-align: left;">Principal</td>
+<td style="text-align: left;">Edit Name / Reset Password</td>
+<td style="text-align: left;">Learner Management &rarr; ACTIONS &rarr; Edit student (pencil icon) or Reset password (key icon)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Learner</strong></td>
+<td style="text-align: left;">Principal</td>
+<td style="text-align: left;">Transition / Graduate</td>
+<td style="text-align: left;">Learner Management &rarr; TRANSITION &rarr; Transition to High School or Mark as Graduated (preserves all progress)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Learner</strong></td>
+<td style="text-align: left;">Principal</td>
+<td style="text-align: left;">Delete / Remove</td>
+<td style="text-align: left;">Learner Management &rarr; ACTIONS &rarr; Remove student icon (blocked if learner already has recorded progress)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Learner</strong></td>
+<td style="text-align: left;">Learner (Self)</td>
+<td style="text-align: left;">Update Photo</td>
+<td style="text-align: left;">Sidebar &rarr; Profile Settings &rarr; Change photo (Full Name &amp; Username are read-only)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="routine-maintenance-tasks">Routine Maintenance Tasks<a class="headerlink" href="#routine-maintenance-tasks" title="Permanent link">&para;</a></h2>
+<p><em>Table 4: Recommended Routine System Maintenance Schedule</em></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Task Description</th>
+<th style="text-align: left;">Frequency</th>
+<th style="text-align: left;">Execution Command / Method</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>MySQL Database Backup</strong></td>
+<td style="text-align: left;">Weekly / Before Year-End Transitions</td>
+<td style="text-align: left;"><code>mysqldump -h 127.0.0.1 -u root --single-transaction fsl_learn &gt; backup.sql</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Composite Index Verification</strong></td>
+<td style="text-align: left;">After Fresh DB Imports</td>
+<td style="text-align: left;">Apply <code>database/migrations/20261209_add_principal_report_indexes.sql</code> (6 covering/composite indexes)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>PHP Zend OPcache Check</strong></td>
+<td style="text-align: left;">After PHP Upgrades</td>
+<td style="text-align: left;">Verify <code>opcache.enable=1</code> and <code>opcache.memory_consumption=128</code> in Laragon <code>php.ini</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Hugging Face Asset Cache Warmup</strong></td>
+<td style="text-align: left;">After New Deployments</td>
+<td style="text-align: left;"><code>cd backend &amp;&amp; python -m scripts.warm_intermediate_cache</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>System Service Verification</strong></td>
+<td style="text-align: left;">Daily (Start of Classes)</td>
+<td style="text-align: left;">Run <code>start.bat</code> (Laragon) and verify Apache (<code>:80</code>), MySQL (<code>:3306</code>), and FastAPI (<code>:8000</code>)</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../usage/" class="md-footer__link md-footer__link--prev" aria-label="Previous: User Operations">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                User Operations
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../troubleshooting/" class="md-footer__link md-footer__link--next" aria-label="Next: Troubleshooting">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Troubleshooting
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../js/print-site.js"></script>
+      
+    
+  </body>
+</html>
