@@ -1,293 +1,204 @@
-# System User Guide
+# Core Operations and User Instructions
 
-This guide explains how to use the **FSL Learn** platform according to your assigned user role: **Student (Learner)**, **Teacher**, or **Principal**.
+This chapter provides step-by-step illustrated operational workflows for accessing FSLearn and using each of its three role-based portals: **Principal (System Administrator)**, **Assigned Teacher**, and **Learner (Elementary and High School)**.
 
-Every feature described below is implemented in the platform's user interface. Please follow the numbered instructions and exact button names to complete each task.
+## Accessing the System and Logging In
 
-## User Roles and Permissions
+FSLearn opens on a welcoming public landing page at `http://localhost/fsl_learn/frontend/index.html` featuring platform highlights and animated FSL alphabet previews, with direct **START LEARNING** and **SIGN IN** buttons leading to the unified authentication portal (`frontend/login.html`). Users are automatically routed to their role-specific workspace upon authentication.
 
-The system enforces strict role-based access control. Review the permissions assigned to each account type:
+![FSLearn Landing Page](assets/images/fig02-landing-page.png)
 
-| User Role | Dashboard URL | Accessible Navigation Items | Primary Responsibilities |
-| :--- | :--- | :--- | :--- |
-| **Student** | `student.html` | **FSL Lessons**, **My Classroom**, **Profile** | Browse lessons across Alphabet, Basic, and Intermediate levels; watch sign demonstration GIFs; mark lessons complete; take multiple-choice quizzes; track personal scores. |
-| **Teacher** | `teacher.html` | **FSL Lessons**, **Classrooms**, **Sign and Spell**, **Profile** | Create and manage classrooms; enroll new and existing students; track individual and class progress metrics; broadcast live sign demonstrations via camera recognition. |
-| **Principal** | `teacher.html` | **Report**, **Code Generator**, **Profile** | Generate and expire 16-character Teacher Registration Codes; review school-wide learning progress; export official Teachers, Students, and Progress reports to PDF/CSV. |
+*Figure 2: FSLearn Landing Page (index.html) displaying platform overview, navigation bar, and animated Alphabet GIF showcase.*
+
+### Signing In to an Existing Account
+
+1. Open a supported browser and click **SIGN IN** (or navigate directly to `http://localhost/fsl_learn/frontend/login.html`).
+2. On the default **Sign In** tab, enter your assigned **USERNAME** (e.g., `principal`, `ana.cruz`, or `chloe.manalo`) and **PASSWORD**.
+3. *Optional*: Click the eye icon inside the **PASSWORD** field to toggle password visibility while typing.
+4. Click **Login** to authenticate. Principals and Teachers are directed to `teacher.html`; Learners are directed to `student.html`.
+
+![FSLearn Login Portal Sign In Tab](assets/images/fig03-login-sign-in.png)
+
+*Figure 3: FSLearn Login Portal (Sign In Tab) displaying role login guidance and live Alphabet GIF cards.*
+
+### New Teacher Self-Registration (Teacher Join)
+
+New teachers who received a single-use **8-character registration code** from the Principal register on the **Teacher Join** tab:
+
+1. Click the **Teacher Join** tab at the top of the login card.
+2. Enter your **FIRST NAME**, **LAST NAME**, desired **USERNAME**, **CREATE PASSWORD**, and **CONFIRM PASSWORD**.
+3. Enter the **8-character alphanumeric TEACHER REGISTRATION CODE** issued by the Principal and click **Create Teacher Account**.
+
+![Teacher Join Self-Registration Form](assets/images/fig04-teacher-join.png)
+
+*Figure 4: Teacher Join self-registration form requiring the Principal-issued 8-character registration code.*
+
+---
+
+## Principal Portal Operations (System Administrator)
+
+Signing in as the Principal (`username: principal`; display name: **FE MASAMAYON BUTAC**) opens the **School Administration** workspace, organized around two sidebar sections — **School Administration** and **Reports** — plus the bottom-left **Profile** button and **Logout** control.
+
+### School Years and Academic Summary Overview
+
+1. Logging in as Principal lands directly on **School Administration &rarr; SCHOOL YEARS**, showing the **ONGOING** school year card (e.g., `SY 2026–2027`, Jun 1, 2026 – Mar 31, 2027) and the **+ CREATE NEW SCHOOL YEAR** button.
+2. Click the ongoing school year card (**SY 2026–2027**) to open the **Academic Summary** dashboard showing live KPIs (**Teachers: 29**, **Enrolled Learners: 29**, **Active Classrooms: 29**) and the two **Academic Tools** shortcuts: **Teacher & Class Management** and **Learner Management**.
+
+![Principal School Years View](assets/images/fig05-principal-school-years.png)
+
+*Figure 5: School Administration — SCHOOL YEARS view displaying ongoing SY 2026–2027 and + CREATE NEW SCHOOL YEAR button.*
+
+![Principal SY 2026-2027 Academic Summary](assets/images/fig06-principal-academic-summary.png)
+
+*Figure 6: Principal SY 2026–2027 Academic Summary showing live KPIs and shortcuts to Teacher & Class Management and Learner Management.*
+
+### Generating and Printing Academic Reports
+
+1. Click **Reports** in the left navigation sidebar to open **Reports & School Overview**, displaying live **SCHOOL SUMMARY** KPIs (**Total Learners**, **Average Lesson Progress**, **Average Assessment Score**) and the two **Available Reports** cards.
+
+    ![Reports and School Overview](assets/images/fig07-reports-school-overview.png)
+
+    *Figure 7: Reports & School Overview displaying live school summary KPIs and the two available report cards.*
+
+2. Click **Student Assessment & Progress Report** to inspect **All Learner Performance**, **Lowest Learner Progress**, or **Individual Learner Performance** filtered by **School Year** and **Learner Classification** (`All` / `Elementary` / `JHS` / `Graduated`), complete with side-by-side progress and assessment bar charts.
+
+    ![Student Assessment and Progress Report](assets/images/fig08-student-assessment-progress-report.png)
+
+    *Figure 8: Student Assessment & Progress Report displaying interactive filters, summary cards, bar charts, and Generate Printable Report.*
+
+3. Click **Overall School Summary Report** to view school-wide indicators (**Total Learners**, **Average Lesson Progress**, **Average Assessment Performance**, **Learners With Assessment Records**) and **Visual Summary** distribution charts.
+4. Click **Generate Printable Report** in either view to export a formatted PDF report via **jsPDF**.
+
+    ![Overall School Summary Report](assets/images/fig09-overall-school-summary-report.png)
+
+    *Figure 9: Overall School Summary Report displaying school indicators, progress distributions, and printable PDF export.*
+
+### Managing Principal Profile and Password
+
+1. Click your profile button at the bottom-left of the sidebar (**FE MASAMAYON BUTAC**) to open **Profile Settings**.
+2. Update your profile photo or **First / Middle / Last Name** and click **SAVE PROFILE CHANGES** (**Username** is read-only), or click **Change Password** under **Security & Password**.
+
+![Principal Profile Settings](assets/images/fig10-principal-profile-settings.png)
+
+*Figure 10: Principal Profile Settings showing Account Information and Security & Password controls.*
+
+---
+
+## Teacher Portal Operations (Assigned Teacher)
+
+When an **Assigned Teacher** (e.g., Ana Cruz, `username: ana.cruz`) signs in for the first time, FSLearn displays a **4-step Welcome Walkthrough** modal. After dismissing the walkthrough, the teacher uses three sidebar modules — **FSL Lessons**, **Classroom Students**, and **Sign and Spell** — plus **Profile** and **Logout**.
+
+### Presenting FSL Curriculum Lessons (Slide View)
+
+1. Click **FSL Lessons** in the left sidebar to open the **Filipino Sign Language Curriculum** displaying **Alphabet Level (26 Lessons)**, **Basic Level (153/160 Lessons)**, and **Intermediate Level (102 Lessons)**.
+2. Click **View Lessons &rarr;** on any level card to open the **Slide View** with a scrollable thumbnail strip on the left, live sign language GIF demonstration, description, **Teaching Tip** callout, navigation chevrons, and the **Present** button for full-screen classroom projection.
+
+![Teacher Filipino Sign Language Curriculum](assets/images/fig11-teacher-fsl-curriculum.png)
+
+*Figure 11: Teacher Filipino Sign Language Curriculum showing Alphabet, Basic, and Intermediate level cards.*
+
+![Alphabet Level Lessons Slide View](assets/images/fig12-alphabet-slide-view.png)
+
+*Figure 12: Alphabet Level Lessons Slide View displaying thumbnail pane, animated Letter A GIF, Teaching Tip, and Present button.*
+
+### Monitoring Assigned Learners and Student Progress Details
+
+1. Click **Classroom Students** in the left sidebar to view the learners assigned to you for the active school year (e.g., Chloe Manalo under Ana Cruz) with live **Alphabet**, **Basic**, and **Intermediate** completion bars.
+2. Click any learner row to open **Student Progress Detail** showing **OVERALL PROGRESS (%)**, **COMPLETED LESSONS**, **COMPLETED LEVELS**, and per-level **Learning Progress** rows with **View** buttons to inspect lesson details and assessment history.
+
+![Teacher Classroom Students Roster](assets/images/fig13-teacher-classroom-students.png)
+
+*Figure 13: Teacher Classroom Students roster listing assigned learners and live level completion bars (read-only account monitoring).*
+
+![Student Progress Detail View](assets/images/fig14-student-progress-detail.png)
+
+*Figure 14: Student Progress Detail view showing Chloe Manalo's overall progress (73%), completed lessons (211/288), and per-level drill-down.*
+
+### Live Sign & Spell Practice Workspace
+
+1. Click **Sign and Spell** in the left sidebar and grant browser webcam permission when prompted.
+2. Type a target word or sentence (up to **60 characters**, e.g., `HELLO`) in the **WORD OR SENTENCE** box and click **Confirm**.
+3. Perform each FSL alphabet sign in front of the camera; MediaPipe extracts **63 normalized hand-landmark coordinates** and the FastAPI Random Forest classifier recognizes each letter across the **SPELLING TARGET** tiles.
+
+![Teacher Sign and Spell Workspace](assets/images/fig15-teacher-sign-and-spell.png)
+
+*Figure 15: Teacher Sign and Spell workspace displaying target phrase input (Max 60 chars) and letter spelling tiles (H E L L O).*
+
+### Updating Teacher Profile
+
+1. Click your name button at the bottom-left of the sidebar (**Ana Cruz**) to open **Profile Settings**.
+2. Click **Change Photo** to upload an avatar, update **First / Middle / Last Name** and click **Save Profile Changes**, or click **Change Password** under **Security & Password**.
+
+![Teacher Profile Settings](assets/images/fig16-teacher-profile-settings.png)
+
+*Figure 16: Teacher Profile Settings for updating profile photo, personal name, and password.*
+
+---
+
+## Learner Portal Operations (Elementary and High School)
+
+Learners sign in using credentials created by the Principal and access two streamlined sidebar sections: **FSL Lessons** and **My Assessments**, plus **Profile Settings**. Regardless of Elementary or High School classification, all learners follow a common progressive learning sequence (**Alphabet &rarr; Basic &rarr; Intermediate**) and must achieve a **perfect 100% score** on each category assessment to unlock the next category or level.
 
 !!! note
-    Students can belong to only one classroom at a time. If a student transfers to a new classroom, their previous teacher must remove them before the new teacher can enroll them.
+    Every level and category enforces **100% assessment mastery progression** so learners build solid retention before advancing.
 
-## Accessing the Platform and Logging In
+### FSL Learning Levels and Progressive Category Unlocking
 
-All users access the application through the centralized sign-in interface. Follow these steps:
+1. After signing in (e.g., `chloe.manalo` or `christian.velasco`), **FSL Learning Levels** displays **Alphabet Level (26 Lessons)**, **Basic Level (160 Lessons)**, and **Intermediate Level (102 Lessons)**. Levels remain locked until the prior level and its assessment are passed with **100%**.
 
-1. Open your web browser and navigate to the application login page: `http://localhost/fsl_learn/frontend/login.html`
+    ![Learner FSL Learning Levels Locked](assets/images/fig17-learner-levels-locked.png)
 
-2. The login screen presents two role tabs: **Student** and **Teacher**:
+    *Figure 17: Learner FSL Learning Levels (Chloe Manalo) showing Alphabet completed (100%) while Basic & Intermediate remain locked pending 100% Alphabet Assessment.*
 
-    - To log in as a student, click the **Student** tab.
-    - To log in as a teacher or principal, click the **Teacher** tab.
+    ![Learner FSL Learning Levels Basic Unlocked](assets/images/fig18-learner-levels-basic-unlocked.png)
 
-3. Enter your assigned **Username** and **Password**.
+    *Figure 18: Learner FSL Learning Levels (Christian Velasco) showing Basic Level unlocked after passing the Alphabet Assessment with 100%.*
 
-4. Click the **Login** (or **Sign In**) button.
+2. Click **Alphabet Level** and select **Letter A** to study the live sign GIF on the left and practice live hand signing on the right **Sign & Practice** webcam panel.
 
-5. Upon successful authentication, students are directed to `student.html`, while teachers and principals are routed to `teacher.html`.
+    ![Alphabet Level Lesson 1 Letter A](assets/images/fig19-learner-alphabet-lesson-a.png)
 
-## Teacher Account Registration
+    *Figure 19: Alphabet Level Lesson 1 (Letter A) displaying live sign animation on the left and webcam Sign & Practice recognition panel on the right.*
 
-New teachers must register an account using a valid **Teacher Registration Code** generated by the School Principal:
+3. Once **Basic Level** is unlocked, click **Basic Level** to browse its **15 categories** (Numbers through H Questions). Use the **Focus Mode** toggle for distraction-free carousel navigation; cards display **Passed (100%)**, **Challenge Ready!**, or **Locked** states.
 
-1. Navigate to the login page (`login.html`) and select the **Teacher** tab.
+    ![Basic Level Categories Grid](assets/images/fig20-learner-basic-categories.png)
 
-2. In the registration form (or by toggling to the register view), complete the required fields:
+    *Figure 20: Basic Level Categories grid displaying Focus Mode toggle alongside Passed (Numbers), Challenge Ready (Colors), and Locked category states.*
 
-    - **First Name** and **Last Name** (combined into Full Name)
-    - **Username** (3 to 30 characters; letters, numbers, underscores, dots, or hyphens)
-    - **Email Address** (optional, for contact records)
-    - **Password** (minimum of 6 characters)
-    - **Confirm Password** (must match password exactly)
-    - **Teacher Registration Code** (16-character code in the format `FSL-XXXXXXXX-XXXXXXXX`)
+### 4-Step Interactive Lesson Flow (Word &rarr; Image &rarr; Sign Language &rarr; Activity)
 
-3. Click the **Create Teacher Account** button.
+1. Open an unlocked category (e.g., **Numbers**) and select **Lesson 1 (One / Isa)**.
+2. **Step 1 — WORD**: Review the vocabulary term in English (**ONE**) and Filipino (**ISA**), then click **Next**.
 
-4. The system validates the code against the database. If the code is active and unredeemed, your teacher account is created immediately and you are logged in to the Teacher Dashboard.
+    ![Basic Level Lesson Step 1 WORD](assets/images/fig21-learner-basic-step1-word.png)
 
-## Teacher Classroom Management
+    *Figure 21: Basic Level Lesson Step 1 (WORD) presenting English (ONE) and Filipino (ISA) bilingual vocabulary cards.*
 
-Teachers organize their learners into distinct classrooms.
+3. **Step 2 — IMAGE & Step 3 — SIGN LANGUAGE**: Observe the visual concept illustration, then watch the live FSL demonstration GIF (**Now, Sign It!**) alongside the bilingual word summary, and click **Start Activity**.
 
-### Creating a Classroom
+    ![Basic Level Lesson Step 3 SIGN LANGUAGE](assets/images/fig22-learner-basic-step3-sign.png)
 
-Follow these steps to establish a new classroom:
+    *Figure 22: Basic Level Lesson Step 3 (SIGN LANGUAGE) displaying the 4-step stepper, English/Filipino word card, animated sign GIF, and Start Activity button.*
 
-1. Log in to the Teacher Dashboard (`teacher.html`).
+4. **Step 4 — ACTIVITY**: Complete the interactive exercise to mark the lesson **Mastered** and unlock the next lesson or category assessment.
 
-2. Click **Classrooms** in the left sidebar navigation (`data-view="students"`).
+### My Assessments, Attempt History, and Learner Profile
 
-3. Click the **Create New Classroom** button (`openCreateModal()`).
+1. Click **My Assessments** in the left sidebar to view **Alphabet Assessment**, **Basic Category Assessments**, and **Intermediate Category Assessments** with passed and recorded counts.
+2. Click any assessment card (e.g., **Numbers**) to open its **Assessment History** modal showing **LATEST SCORE**, **BEST SCORE**, **TOTAL ATTEMPTS**, **Passing Requirement (100%)**, and individual recorded attempts.
+3. Click your profile button at the bottom-left (e.g., **Chloe Manalo**) to open **Profile Settings**, update your profile photo via **Change photo**, or review your read-only **Full Name** and **Username**.
 
-4. In the modal dialog:
+![Learner My Assessments Dashboard](assets/images/fig23-learner-my-assessments.png)
 
-    - Enter the **Classroom Name** (e.g., `Grade 1 - Daisy`).
-    - Enter a brief **Description** (optional).
+*Figure 23: Learner My Assessments dashboard grouping Alphabet, Basic Category, and Intermediate Category assessment progress.*
 
-5. Click **Create Classroom**.
+![Numbers Assessment History Modal](assets/images/fig24-learner-assessment-history.png)
 
-6. The system generates a unique 6-character alphanumeric **Classroom Code** (e.g., `QPELNG`) and displays the classroom in your directory.
+*Figure 24: Numbers Assessment History modal displaying Latest Score (10/10 — 100%), Best Score, Total Attempts, and Passed status.*
 
-### Managing Classroom Details
+![Learner Profile Settings](assets/images/fig25-learner-profile-settings.png)
 
-Follow these steps to update or inspect a classroom:
+*Figure 25: Learner Profile Settings displaying Change photo button, read-only Full Name/Username, and encrypted password notice.*
 
-1. In the **Classrooms** list, click on any classroom card to open its detail view.
-
-2. To update the name or description, click the edit icon, update the fields, and click **Save Changes**.
-
-3. To view enrolled learners, scroll down to the **Classroom Learners** table.
-
-!!! warning
-    Deleting a classroom is irreversible. Deleting a classroom permanently disassociates its enrolled students and deletes classroom-specific quiz results. Always ensure student records are backed up before removing a classroom.
-
-## Enrolling and Managing Learners
-
-Teachers create student accounts directly inside their classrooms. Students do not self-register on the public landing page.
-
-### Adding a New Student to a Classroom
-
-Follow these steps to create and enroll a new student account:
-
-1. In the Teacher Dashboard, select **Classrooms** and click your desired classroom.
-
-2. Click the **Add Learner** button to launch the student creation modal.
-
-3. Complete the learner profile details:
-
-    - **Full Name** (e.g., `Marian Marchan`)
-    - **Username** (e.g., `marian10949`)
-    - **Password** (temporary password for the pupil, at least 6 characters)
-    - **Age** (e.g., `10`)
-    - **Gender** (select `Boy`, `Girl`, `Male`, `Female`, or `Other`)
-
-4. Click **Save Learner**.
-
-5. The student is created in the database, assigned the `student` role, and enrolled into your classroom. Provide the username and temporary password to the student or their guardian.
-
-### Enrolling an Existing Learner
-
-Follow these steps to link a student account to your classroom:
-
-1. If the pupil already has an account in the system and is not currently enrolled in any other classroom, open your classroom and click **Enroll Existing Learner**.
-
-2. Select or search for the learner by username or name.
-
-3. Click **Confirm Enrollment**. If the student is already enrolled in another classroom, an alert will notify you to resolve the transfer with the previous teacher first.
-
-## Student Learning Experience
-
-Students use the **FSL Lessons** portal to study Filipino Sign Language vocabulary:
-
-1. Log in as a student on `login.html`.
-
-2. Click **FSL Lessons** (`data-view="learn"`) in the left sidebar or bottom mobile bar.
-
-3. The screen presents three progressive learning tiers:
-
-    - **Alphabet**: 26 letters of the FSL alphabet.
-    - **Basic Vocabulary**: 15 categories (Numbers, Colors, Fruits, Vegetables, Animals, Food, etc.).
-    - **Intermediate Vocabulary**: 9 categories (Occupations, Transportation, Emergencies, Community, etc.).
-
-4. Click on a level, then select a category card (e.g., `Colors` or `Everyday Greetings`).
-
-5. Click on an individual lesson card to open the **Lesson Viewer**:
-
-    - Observe the high-definition animated sign demonstration GIF.
-    - Read the English and Filipino vocabulary term.
-    - Review the descriptive signing instructions and **Helpful Tips**.
-
-6. Practice the sign with your hand.
-
-7. Click the **Mark Lesson as Complete** button. The system updates your progress bar and awards completion credit.
-
-## Taking Module Mastery Quizzes
-
-Each learning level and category includes multiple-choice quizzes to evaluate sign comprehension:
-
-1. Navigate to **FSL Lessons** and scroll to the bottom of the module or category to find the quiz banner (e.g., **Alphabet Mastery Quiz**).
-
-2. Click **Start Quiz**.
-
-3. Read the prompt and examine the displayed sign image or question term.
-
-4. Click one of the multiple-choice options.
-
-5. The animated **Feedback Tray** slides up from the bottom of the screen:
-
-    - A green tray with a checkmark indicates a **Correct** response.
-    - A red tray indicates an **Incorrect** response and highlights the correct sign.
-
-6. Click **Continue** to move to the next question.
-
-7. Upon answering all questions, the quiz completion summary appears, displaying your total points, total questions, and percentage score.
-
-8. Scores meeting or exceeding 70% earn passing status and are recorded in the database under `quiz_results`.
-
-## Teacher "Sign & Spell" Live Alphabet Recognition
-
-Teachers can demonstrate and practice signs live in front of the class using the integrated AI computer vision tool:
-
-1. Log in to the Teacher Dashboard (`teacher.html`).
-
-2. Click **Sign and Spell** in the sidebar navigation (`data-view="sign-spell"`).
-
-3. Click the **Start Camera** button. When prompted by your browser, click **Allow** to grant webcam access.
-
-4. Position yourself so your upper body and hands are visible inside the video frame.
-
-5. Raise your dominant hand facing the camera. The MediaPipe hand tracker draws landmark connections across your hand joints.
-
-6. Form an FSL alphabet letter (e.g., `A`, `B`, or `C`).
-
-7. The system transmits the 63 normalized coordinates to the local ML service (`http://127.0.0.1:8000/api/recognize`).
-
-8. The predicted letter and confidence score appear in real time on the live recognition display.
-
-9. To conclude the demonstration, click **Stop Camera**.
-
-Below is a sample API request payload transmitted to the machine learning service during recognition:
-
-```json
-{
-  "landmarks": [
-    0.542, 0.721, -0.001,
-    0.498, 0.684, -0.015,
-    0.472, 0.612, -0.024,
-    0.461, 0.545, -0.031,
-    0.450, 0.490, -0.038,
-    0.512, 0.485, -0.012,
-    0.518, 0.420, -0.022,
-    0.522, 0.380, -0.029,
-    0.525, 0.345, -0.035,
-    0.545, 0.495, -0.010,
-    0.552, 0.435, -0.020,
-    0.556, 0.395, -0.027,
-    0.558, 0.360, -0.033,
-    0.575, 0.515, -0.012,
-    0.582, 0.465, -0.021,
-    0.585, 0.430, -0.028,
-    0.587, 0.400, -0.034,
-    0.605, 0.545, -0.015,
-    0.615, 0.505, -0.024,
-    0.620, 0.475, -0.030,
-    0.622, 0.450, -0.035
-  ]
-}
-```
-
-## Principal Code Generator
-
-The School Principal is the sole authority permitted to issue Teacher Registration Codes:
-
-1. Log in with the protected Principal account (`username: principal`).
-
-2. Click **Code Generator** in the sidebar navigation (`data-view="code"`).
-
-3. In the security check modal, re-enter your **Principal Password** to confirm your identity.
-
-4. Select the code **Expiration Window**:
-
-    - `24 Hours`
-    - `7 Days`
-    - `30 Days`
-
-5. Click **Generate Code**.
-
-6. The system creates a new 16-character code (e.g., `FSL-3A9F1C2B-E04D7A6F`) and adds it to the **Active Registration Codes** table.
-
-7. Click the **Copy Code** button next to the entry to copy it to your clipboard and deliver it to the onboarding teacher.
-
-## Principal Reports & School Analytics
-
-The Principal monitors school-wide learning metrics and generates printable documentation for school records:
-
-1. In the Principal Dashboard, click **Report** in the sidebar navigation (`data-view="report"`).
-
-2. Select one of the three primary report types:
-
-    - **Teachers Report**: List of registered teachers, assigned classrooms, and total enrolled pupils.
-    - **Students Report**: Roster of students with completed lesson counts, average quiz scores, and last active dates.
-    - **Overall Learning Progress Report**: School-wide breakdown across Alphabet, Basic, and Intermediate categories.
-
-3. Use the top filter controls to narrow data by **School Year**, **Grade Level**, or **Section**.
-
-4. To save an official copy, click **Export PDF**. The browser compiles the report using jsPDF and AutoTable and initiates an immediate file download.
-
-5. To export raw spreadsheet data, click **Export CSV**.
-
-## Profile Management and Logging Out
-
-Users can update their personal profile information and terminate sessions securely.
-
-### Updating Profile Details
-
-Follow these steps to modify your user account:
-
-1. Click the **Profile** button at the bottom of the sidebar.
-
-2. Update your **Full Name** or contact **Email**.
-
-3. To upload a personal picture, click **Upload Avatar**, select a JPEG or PNG image from your computer, and save.
-
-4. To change your password, enter your current password, type your new password, and click **Update Password**.
-
-### Logging Out
-
-Follow these steps to end your session:
-
-1. Click the **Logout** button located in the sidebar or mobile menu.
-
-2. In the **Log Out?** confirmation modal, click **Log Out** to confirm.
-
-3. The platform clears session tokens and redirects you to `login.html`.
-
-For assistance troubleshooting common login or runtime errors, see the [Troubleshooting Guide](troubleshooting.md).
+For Principal administration workflows including School Years, Teacher Registration Codes, and Learner CRUD, continue to [Administration](administration.md).

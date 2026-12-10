@@ -1,0 +1,20 @@
+/* FSLearn Color Theme (matching FSLearn platform screenshots) */
+
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #004ac6;
+  --md-primary-fg-color--light: #2563eb;
+  --md-primary-fg-color--dark: #03045E;
+  --md-primary-bg-color: #ffffff;
+  --md-accent-fg-color: #0096b2;
+  --md-accent-fg-color--transparent: rgba(0, 150, 178, 0.12);
+  --md-typeset-a-color: #004ac6;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #0077B6;
+  --md-primary-fg-color--light: #00B4D8;
+  --md-primary-fg-color--dark: #03045E;
+  --md-accent-fg-color: #00B4D8;
+  --md-accent-fg-color--transparent: rgba(0, 180, 216, 0.14);
+  --md-typeset-a-color: #60a5fa;
+}

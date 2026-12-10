@@ -1,0 +1,66 @@
+# Technical Support and System Maintenance Reference
+
+## System Summary & Deployed Endpoints
+
+FSLearn combines static frontend pages (`index.html`, `login.html`, `teacher.html`, `student.html`) with the OPcache-accelerated PHP REST API (`/api/*`) and the FastAPI ML service (`:8000/api/recognize` and `:8000/api/assets/*`). All curriculum media (**1,456 sign GIFs, lesson buttons, and quiz visuals**) are delivered transparently through `backend/php/assets.php` with warm disk caching and HTTP Range/ETag support.
+
+### Verified Performance & ML Accuracy Benchmarks
+
+Under verified load and stress testing at **200,000 records**, FSLearn achieved **513.31 ms** average response with **0.00% errors** at 5 constant users, sustained **0.00% errors** through **500 concurrent users**, and achieved **99.91% hold-out accuracy** (**99.96% ± 0.04%** 5-fold cross-validation) on the 26-letter FSL Alphabet Random Forest classifier.
+
+## Technical Support and Contact Information
+
+For unresolved technical issues, token renewal (`HF_TOKEN` / `HF_ASSET_TOKEN`), database recovery, or feature inquiries, contact the **FSLearn Capstone Development Team** (**Marian G. Marchan**, **Raymart T. Upao**, **Anjo A. Fernandez**) or the **School IT Administrator** at **Tomas Sagun Integrated School**.
+
+When reporting an issue, always include:
+
+- Your **User Role** and **Username** (never share your plaintext password).
+- The exact **screen/URL** and a screenshot of the error banner or browser console.
+- The JSON output of `http://127.0.0.1:8000/api/health` and the current **School Year** label.
+
+## Appendix A: Database Tables and Curriculum Structure
+
+*Table 6: FSLearn Curriculum Modules and Lesson Breakdown (289 Lessons)*
+
+| Module / Level | Lesson Count | Categories Included | Progression & Unlocking Rule |
+| :--- | :--- | :--- | :--- |
+| **Alphabet** | 26 | Letters A–Z + Alphabet Mastery Quiz (ID 1) | Sequential A–Z lessons with webcam gesture recognition; **100% score** on Alphabet Assessment unlocks Basic Level. |
+| **Basic** | 161 | Numbers, Colors, Fruits, Vegetables, Family, Shapes, Animals, Body Parts, Food & Drinks, School Objects, School Subjects, Time, Weather, Everyday Greetings, H Questions | 4-step interactive flow (Word &rarr; Image &rarr; Sign Language &rarr; Activity); **100% score** per category assessment unlocks the next category. |
+| **Intermediate** | 102 | Occupations, Transportation, Hobbies, Daily Routine, Emergencies, Community, Emotions & Opinions, Meet & Greet, Money Matters | Unlocks after all Basic categories are passed; **100% passing criterion** per category assessment. |
+
+### MySQL 8.4 Relational Schema Overview
+
+The MySQL 8.4 database (`fsl_learn`) comprises **12 streamlined tables** optimized with **6 composite report indexes** (`database/migrations/20261209_add_principal_report_indexes.sql`):
+
+- **Accounts & Registry**: `users`, `teacher_records`, `teacher_registration_codes`
+- **Academic Structure & Assignments**: `school_years`, `teacher_school_year_assignments`, `learner_school_year_assignments`
+- **Curriculum & Progress**: `lessons`, `learner_progress`
+- **Assessments**: `assessment_results` (with JSON answer snapshots)
+- **History & Audit**: `learner_progression_history`, `school_year_audit_logs`, `learner_notifications`
+
+## Glossary and Index
+
+- **API (Application Programming Interface)**: The RESTful HTTP/JSON interface exposed under `/api/*` by PHP and `:8000/api/*` by FastAPI.
+- **FastAPI**: Python 3.11+ web service hosting the Random Forest gesture classifier (`/api/recognize`) and Hugging Face asset streamer (`/api/assets`).
+- **Focus Mode**: Distraction-free carousel toggle inside Basic and Intermediate category views for easier learner navigation.
+- **FSL (Filipino Sign Language)**: The national sign language of the Filipino Deaf community (RA 11106) taught across FSLearn's 289 lessons.
+- **Hugging Face Asset Proxy**: Authenticated streaming pipeline (`assets.php` &rarr; `hf_asset_loader.py`) that fetches and caches curriculum GIFs/images from the private dataset repo.
+- **Learner Classification**: Administrative stage assigned to each learner (`Elementary`, `High School`, or `Graduated`) that tracks progression without separating learners into different FSL curricula.
+- **MediaPipe Hands**: Client-side computer vision library extracting 21 3D hand landmarks (63 floats) from webcam frames for Alphabet recognition.
+- **PDO (PHP Data Objects)**: Database abstraction layer used by the PHP backend to run parameterized queries against MySQL 8.4.
+- **Principal (System Administrator)**: Protected administrator account (`username: principal`) overseeing school years, teacher registration codes, learner account CRUD, teacher-learner assignments, transitions, and reports.
+- **RBAC (Role-Based Access Control)**: Security model strictly separating capabilities among Principal, Assigned Teacher, and Learner roles.
+- **Teacher Registration Code**: Single-use, 8-character alphanumeric code generated by the Principal (5-minute validity) required for Teacher Join sign-up.
+- **Zend OPcache**: Built-in PHP bytecode caching engine (128 MB) that keeps precompiled PHP scripts in RAM to accelerate API response times.
+
+## References
+
+- FastAPI. (2024). *FastAPI framework documentation (Version 0.115.0)*. https://fastapi.tiangolo.com/
+- Google AI for Developers. (2024). *MediaPipe Hand Landmarker guide*. https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker
+- Hugging Face. (2025). *Hugging Face Hub Python library documentation*. https://huggingface.co/docs/huggingface_hub/
+- Oracle Corporation. (2024). *MySQL 8.4 Reference Manual*. https://dev.mysql.com/doc/refman/8.4/en/
+- Parallax / yEd / jsPDF Contributors. (2024). *jsPDF & jsPDF-AutoTable client-side PDF generation*. https://github.com/parallax/jsPDF
+- Pedregosa, F., Varoquaux, G., Gramfort, A., Michel, V., Thirion, B., Grisel, O., et al. (2011). Scikit-learn: Machine learning in Python. *Journal of Machine Learning Research*, 12, 2825–2830.
+- Republic Act No. 11106. (2018). *Filipino Sign Language Act*. Official Gazette of the Republic of the Philippines.
+- The PHP Group. (2024). *PHP Data Objects (PDO) and Zend OPcache manual*. https://www.php.net/manual/en/book.pdo.php
+- Tailwind Labs. (2024). *Tailwind CSS documentation*. https://tailwindcss.com/docs

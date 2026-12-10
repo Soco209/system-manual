@@ -1,19 +1,19 @@
-site_name: FSL Learn User Manual
-site_description: System User Manual for FSL Learn — Filipino Sign Language Vocabulary Learning Platform
-site_author: FSL Learn Development Team
+site_name: FSLearn User Manual
+site_description: Official System User Manual for FSLearn — Filipino Sign Language Vocabulary & Assessment Platform (Version 2.0.0)
+site_author: FSLearn Development Team
 
 theme:
   name: material
   palette:
     - scheme: default
-      primary: teal
-      accent: light blue
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
     - scheme: slate
-      primary: teal
-      accent: light blue
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
@@ -25,8 +25,12 @@ theme:
     - search.highlight
     - content.code.copy
 
+extra_css:
+  - stylesheets/extra.css
+
 markdown_extensions:
   - admonition
+  - pymdownx.details
   - pymdownx.highlight:
       anchor_linenums: true
       line_spans: __span
@@ -36,10 +40,12 @@ markdown_extensions:
       permalink: true
 
 nav:
-  - Home: index.md
-  - Installation: installation.md
-  - Usage: usage.md
+  - Home & Overview: index.md
+  - Installation & Setup: installation.md
+  - User Operations: usage.md
+  - Administration: administration.md
   - Troubleshooting: troubleshooting.md
+  - Support & Reference: reference.md
 
 plugins:
   - search
