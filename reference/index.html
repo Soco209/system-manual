@@ -9,7 +9,7 @@
         <meta name="description" content="Official System User Manual for FSLearn — Filipino Sign Language Vocabulary & Assessment Platform (Version 2.0.0)">
       
       
-        <meta name="author" content="Marian G. Marchan, Raymart T. Upao, Anjo A. Fernandez">
+        <meta name="author" content="FSLearn Development Team">
       
       
       
@@ -20,7 +20,7 @@
         
       
       
-      <link rel="icon" href="../assets/logo.svg">
+      <link rel="icon" href="../assets/images/favicon.png">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
@@ -46,16 +46,14 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
       
     
     
       <link rel="stylesheet" href="../css/print-site.css">
     
       <link rel="stylesheet" href="../css/print-site-material.css">
-    
-      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
     
       <link rel="stylesheet" href="../stylesheets/extra.css">
     
@@ -102,7 +100,8 @@
   <nav class="md-header__inner md-grid" aria-label="Header">
     <a href=".." title="FSLearn User Manual" class="md-header__button md-logo" aria-label="FSLearn User Manual" data-md-component="logo">
       
-  <img src="../assets/logo.svg" alt="logo">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
@@ -227,7 +226,8 @@
   <label class="md-nav__title" for="__drawer">
     <a href=".." title="FSLearn User Manual" class="md-nav__button md-logo" aria-label="FSLearn User Manual" data-md-component="logo">
       
-  <img src="../assets/logo.svg" alt="logo">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
 
     </a>
     FSLearn User Manual
@@ -669,29 +669,6 @@
 <h2 id="system-summary-deployed-endpoints">System Summary &amp; Deployed Endpoints<a class="headerlink" href="#system-summary-deployed-endpoints" title="Permanent link">&para;</a></h2>
 <p>FSLearn combines static frontend pages (<code>index.html</code>, <code>login.html</code>, <code>teacher.html</code>, <code>student.html</code>) with the OPcache-accelerated PHP REST API (<code>/api/*</code>) and the FastAPI ML service (<code>:8000/api/recognize</code> and <code>:8000/api/assets/*</code>). All curriculum media (<strong>1,456 sign GIFs, lesson buttons, and quiz visuals</strong>) are delivered transparently through <code>backend/php/assets.php</code> with warm disk caching and HTTP Range/ETag support.</p>
 <h3 id="verified-performance-ml-accuracy-benchmarks">Verified Performance &amp; ML Accuracy Benchmarks<a class="headerlink" href="#verified-performance-ml-accuracy-benchmarks" title="Permanent link">&para;</a></h3>
-<div class="fsl-kpi-bar">
-  <div class="fsl-kpi-item">
-    <div class="fsl-kpi-label">Load Test Scale</div>
-    <div class="fsl-kpi-value">200,000</div>
-    <div class="fsl-kpi-sub">Database Records Tested</div>
-  </div>
-  <div class="fsl-kpi-item">
-    <div class="fsl-kpi-label">Avg Response (5 Users)</div>
-    <div class="fsl-kpi-value">513.31 ms</div>
-    <div class="fsl-kpi-sub">0.00% Error Rate</div>
-  </div>
-  <div class="fsl-kpi-item">
-    <div class="fsl-kpi-label">Stress Concurrency</div>
-    <div class="fsl-kpi-value">500 Users</div>
-    <div class="fsl-kpi-sub">0.00% Sustained Errors</div>
-  </div>
-  <div class="fsl-kpi-item">
-    <div class="fsl-kpi-label">Alphabet AI Accuracy</div>
-    <div class="fsl-kpi-value">99.91%</div>
-    <div class="fsl-kpi-sub">99.96% &plusmn; 0.04% (5-Fold CV)</div>
-  </div>
-</div>
-
 <p>Under verified load and stress testing at <strong>200,000 records</strong>, FSLearn achieved <strong>513.31 ms</strong> average response with <strong>0.00% errors</strong> at 5 constant users, sustained <strong>0.00% errors</strong> through <strong>500 concurrent users</strong>, and achieved <strong>99.91% hold-out accuracy</strong> (<strong>99.96% ± 0.04%</strong> 5-fold cross-validation) on the 26-letter FSL Alphabet Random Forest classifier.</p>
 <h2 id="technical-support-and-contact-information">Technical Support and Contact Information<a class="headerlink" href="#technical-support-and-contact-information" title="Permanent link">&para;</a></h2>
 <p>For unresolved technical issues, token renewal (<code>HF_TOKEN</code> / <code>HF_ASSET_TOKEN</code>), database recovery, or feature inquiries, contact the <strong>FSLearn Capstone Development Team</strong> (<strong>Marian G. Marchan</strong>, <strong>Raymart T. Upao</strong>, <strong>Anjo A. Fernandez</strong>) or the <strong>School IT Administrator</strong> at <strong>Tomas Sagun Integrated School</strong>.</p>
@@ -702,36 +679,6 @@
 <li>The JSON output of <code>http://127.0.0.1:8000/api/health</code> and the current <strong>School Year</strong> label.</li>
 </ul>
 <h2 id="appendix-a-database-tables-and-curriculum-structure">Appendix A: Database Tables and Curriculum Structure<a class="headerlink" href="#appendix-a-database-tables-and-curriculum-structure" title="Permanent link">&para;</a></h2>
-<div class="fsl-card-grid">
-  <div class="fsl-card fsl-card--rose">
-    <div class="fsl-card-top">
-      <strong class="fsl-card-title">Alphabet Level</strong>
-      <span class="fsl-card-badge">26 Lessons</span>
-    </div>
-    <div class="fsl-card-body">
-      <p class="fsl-card-text">Letters A–Z with sequential webcam gesture recognition and Alphabet Mastery Quiz (ID 1). Passing at 100% unlocks Basic Level.</p>
-    </div>
-  </div>
-  <div class="fsl-card fsl-card--emerald">
-    <div class="fsl-card-top">
-      <strong class="fsl-card-title">Basic Level</strong>
-      <span class="fsl-card-badge">161 Lessons</span>
-    </div>
-    <div class="fsl-card-body">
-      <p class="fsl-card-text">15 everyday categories using the 4-step interactive flow (Word &rarr; Image &rarr; Sign Language &rarr; Activity) with 100% category mastery gating.</p>
-    </div>
-  </div>
-  <div class="fsl-card fsl-card--violet">
-    <div class="fsl-card-top">
-      <strong class="fsl-card-title">Intermediate Level</strong>
-      <span class="fsl-card-badge">102 Lessons</span>
-    </div>
-    <div class="fsl-card-body">
-      <p class="fsl-card-text">9 advanced communicative categories unlocking after all Basic categories are passed, maintaining the 100% passing criterion.</p>
-    </div>
-  </div>
-</div>
-
 <p><em>Table 6: FSLearn Curriculum Modules and Lesson Breakdown (289 Lessons)</em></p>
 <table>
 <thead>
@@ -829,30 +776,6 @@
       
         <footer class="md-footer">
   
-    
-      
-      <nav class="md-footer__inner md-grid" aria-label="Footer" >
-        
-          
-          <a href="../troubleshooting/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Troubleshooting">
-            <div class="md-footer__button md-icon">
-              
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
-            </div>
-            <div class="md-footer__title">
-              <span class="md-footer__direction">
-                Previous
-              </span>
-              <div class="md-ellipsis">
-                Troubleshooting
-              </div>
-            </div>
-          </a>
-        
-        
-      </nav>
-    
-  
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
       <div class="md-copyright">
@@ -878,7 +801,7 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.sections", "navigation.top", "search.suggest", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
